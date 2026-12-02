@@ -17,15 +17,15 @@ right_image: /uploads/dbb-1.jpeg
 project_na:
   - description: Omschrijving
     image: /uploads/dbb-10.jpg
-    column_size: col-3_xs-12
+    column_size: col-4_xs-12
     aspect_ratio: portrait
   - description: Omschrijving
     image: /uploads/dbb-10.jpg
-    column_size: col-3_xs-12
+    column_size: col-4_xs-12
     aspect_ratio: portrait
   - description: Omschrijving
     image: /uploads/dbb-10.jpg
-    column_size: col-3_xs-12
+    column_size: col-4_xs-12
     aspect_ratio: portrait
 project_voor:
   - description: ''
@@ -36,7 +36,8 @@ seo:
   title:
   description:
   social_image:
-  keywords: []
+  keywords:
+    -
   hide-from-google: false
 ---
 ## <span class="light-logo-text"><strong>Project omschrijving</strong></span>
