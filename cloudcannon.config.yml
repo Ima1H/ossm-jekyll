@@ -141,6 +141,23 @@ _inputs:
       empty_type: array
     cascade: true
 
+  # SEO-instellingen
+  keywords:
+    type: array
+    label: Zoekwoorden
+    options:
+      empty_type: array
+
+  "keywords[*]":
+    type: text
+
+  social_image:
+    type: image
+    label: Social media afbeelding
+
+  hide-from-google:
+    type: checkbox
+    label: Verbergen voor Google
 
   # Projectafbeeldingen
 
