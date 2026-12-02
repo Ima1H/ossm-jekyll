@@ -4,14 +4,28 @@
 # ==================================================
 
 collections_config:
+  
   posts:
     path: _posts
     name: Projecten
     output: true
     icon: work
+
+    schemas:
+      interieur:
+        name: Interieurarchitectuur
+        path: .cloudcannon/schemas/interieur.md
+        icon: chair
+
+      branding:
+        name: Branding
+        path: .cloudcannon/schemas/branding.md
+        icon: palette
+
     create:
       path: >-
         [relative_base_path]/{date|year}-{date|month}-{date|day}-{title|slugify}.[ext]
+
 
   drafts:
     path: _drafts
@@ -218,33 +232,69 @@ _inputs:
         - right
 
 
+
 # ==================================================
 # VISUAL EDITOR
 # ==================================================
 
 _editables:
   content:
-    type: markdown
+
+    # Headings
+    format: p h1 h2 h3 h4 h5 h6
+
+    # Text formatting
+    bold: true
+    italic: true
+    underline: true
+    strike: true
+    subscript: true
+    superscript: true
+    removeformat: true
+    copyformatting: true
+
+    # Text alignment - OSSM classes
+    align:
+      default: left
+      left: true
+      center: true
+      right: true
+      justify: true
+      classes:
+        left: text-left
+        center: text-center
+        right: text-right
+        justify: text-justify
+
+    # Lists
+    numberedlist: true
+    bulletedlist: true
+    indent: true
+    outdent: true
+
+    # Content
+    blockquote: true
+    horizontalrule: true
+    table: true
+    link: true
+    image: true
+    embed: true
+
+    # Code
+    code: true
+
+    # History
+    undo: true
+    redo: true
+
+    # Custom snippets
     snippet: true
-    options:
-      styles: /editor.css
-      blockquote: true
-      horizontalrule: true
-      format: p h1 h2 h3 h4 h5 h6
-      bold: true
-      italic: true
-      numberedlist: true
-      bulletedlist: true
-      code: true
-      table: true
-      embed: true
-      link: true
-      undo: true
-      redo: true
-      underline: true
-      strike: true
-      image: true
-  cascade: true
+
+    # OSSM stylesheet
+    styles: /editor.css
+
+    # Protect custom HTML
+    allow_custom_markup: false
 
 
 # ==================================================

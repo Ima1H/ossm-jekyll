@@ -1,10 +1,42 @@
+/* =========================================
+   OSSM - CloudCannon Content Editor
+   ========================================= */
 
-/* CloudCannon Content Editor */
+/* Bestaande OSSM lettertypes */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600;700&family=Work+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400&display=swap');
+
+/* Bestaande OSSM stylesheet */
+
+@import url('./styles.css');
+
+
+/* =========================================
+   Editor basis
+   ========================================= */
+
+body {
+    font-family: 'Work Sans', sans-serif;
+    color: #4A4A4A;
+    background-color: #ffffff;
+    padding: 1rem;
+    font-weight: 200;
+}
+
+
+/* =========================================
+   Afbeeldingen
+   ========================================= */
 
 img {
     max-width: 100%;
     height: auto;
 }
+
+
+/* =========================================
+   Image Gallery Snippet
+   ========================================= */
 
 .image-gallery {
     display: flex;
@@ -15,6 +47,11 @@ img {
     flex: 1;
     min-width: 0;
 }
+
+
+/* =========================================
+   Floating Image Snippet
+   ========================================= */
 
 .float-left {
     float: left;
@@ -30,6 +67,11 @@ img {
     max-width: 50%;
 }
 
+
+/* =========================================
+   Aspect Ratios - Editor
+   ========================================= */
+
 .portrait {
     aspect-ratio: 3 / 4;
 }
@@ -40,4 +82,77 @@ img {
 
 .square {
     aspect-ratio: 1 / 1;
+}
+
+/* Neutraliseer de padding van de bestaande
+   achtergrondafbeeldingen in de snippets */
+
+.image-gallery .portrait,
+.image-gallery .landscape,
+.image-gallery .square {
+    padding-bottom: 0;
+}
+
+.image-gallery .portrait img,
+.image-gallery .landscape img,
+.image-gallery .square img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* =========================================
+   OSSM - Selectable Editor Styles
+   ========================================= */
+
+/* Project typography */
+
+h2.title-project {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 300;
+}
+
+p.title-testimonial {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 200;
+    font-style: italic;
+}
+
+/* Text accents */
+
+span.uppercase {
+    text-transform: uppercase;
+}
+
+span.black-text {
+    color: #070808;
+}
+
+span.dark-text {
+    color: #4A4A4A;
+}
+
+span.light-logo-text {
+    color: #F6EA49;
+}
+
+/* Text alignment */
+
+.text-left {
+    text-align: left;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.text-justify {
+    text-align: justify;
 }
