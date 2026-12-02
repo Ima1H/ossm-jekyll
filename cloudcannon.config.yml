@@ -142,6 +142,7 @@ _inputs:
     cascade: true
 
   # SEO-instellingen
+
   keywords:
     type: array
     label: Zoekwoorden
