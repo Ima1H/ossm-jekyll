@@ -1,0 +1,7 @@
+collections:
+  posts:
+    output: true
+    permalink: /projects/:year/:slug
+  drafts:
+    output: true
+    permalink: /drafts/:name.html

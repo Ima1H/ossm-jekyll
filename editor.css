@@ -1,0 +1,43 @@
+
+/* CloudCannon Content Editor */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.image-gallery {
+    display: flex;
+    gap: 1rem;
+}
+
+.image-gallery > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.float-left {
+    float: left;
+    margin: 0 1rem 1rem 0;
+}
+
+.float-right {
+    float: right;
+    margin: 0 0 1rem 1rem;
+}
+
+.max-w-50p {
+    max-width: 50%;
+}
+
+.portrait {
+    aspect-ratio: 3 / 4;
+}
+
+.landscape {
+    aspect-ratio: 4 / 3;
+}
+
+.square {
+    aspect-ratio: 1 / 1;
+}

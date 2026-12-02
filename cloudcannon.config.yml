@@ -1,4 +1,118 @@
+
+# ==================================================
+# COLLECTIONS
+# ==================================================
+
+collections_config:
+  posts:
+    path: _posts
+    name: Projecten
+    output: true
+    icon: work
+    create:
+      path: >-
+        [relative_base_path]/{date|year}-{date|month}-{date|day}-{title|slugify}.[ext]
+
+  drafts:
+    path: _drafts
+    name: Concepten
+    output: true
+    url: /drafts/[slug].html
+    icon: stylus_pencil
+
+    schemas:
+      interieur:
+        name: Interieurarchitectuur
+        path: .cloudcannon/schemas/interieur.md
+        icon: chair
+
+      branding:
+        name: Branding
+        path: .cloudcannon/schemas/branding.md
+        icon: palette
+
+    create:
+      path: >-
+        [relative_base_path]/{title|slugify}.[ext]
+      publish_to: posts
+
+    disable_add: false
+    disable_add_folder: false
+    disable_file_actions: false
+
+  pages:
+    path: ''
+    name: Pagina's
+    output: true
+    filter: strict
+    icon: wysiwyg
+
+  data:
+    path: _data
+    name: Sitegegevens
+    output: false
+    icon: settings
+
+
+# ==================================================
+# COLLECTION GROUPS
+# ==================================================
+
+collection_groups:
+  - heading: Website
+    collections:
+      - pages
+
+  - heading: Portfolio
+    collections:
+      - posts
+      - drafts
+
+  - heading: Instellingen
+    collections:
+      - data
+
+
+# ==================================================
+# INPUTS
+# ==================================================
+
 _inputs:
+
+  # Algemene projectgegevens
+
+  title:
+    type: text
+    label: Projecttitel
+
+  date:
+    type: date
+    label: Publicatiedatum
+
+  client:
+    type: text
+    label: Klant
+
+  author:
+    type: text
+    label: Auteur
+
+  description:
+    type: textarea
+    label: Omschrijving
+
+  testimonial:
+    type: textarea
+    label: Klantengetuigenis
+
+  featured:
+    type: checkbox
+    label: Uitgelicht project
+
+  review:
+    type: checkbox
+    label: Review tonen
+
   categories:
     type: multiselect
     options:
@@ -13,10 +127,79 @@ _inputs:
       empty_type: array
     cascade: true
 
+
+  # Projectafbeeldingen
+
+  featured_image:
+    type: image
+    label: Hoofdafbeelding
+
+  left_image:
+    type: image
+    label: Linker bannerfoto
+
+  right_image:
+    type: image
+    label: Rechter bannerfoto
+
+  image:
+    type: image
+    label: Afbeelding
+
   images:
     type: array
     options:
       structures: _structures.images
+
+
+  # Projectgalerijen
+
+  project_na:
+    type: array
+    label: Foto's na
+    options:
+      structures: _structures.project_gallery
+
+  project_voor:
+    type: array
+    label: Foto's vooraf
+    options:
+      structures: _structures.project_gallery
+
+  project:
+    type: array
+    label: Projectgalerij
+    options:
+      structures: _structures.project_gallery
+
+  column_size:
+    type: select
+    label: Fotobreedte
+    options:
+      values:
+        - id: col-3_xs-12
+          name: Kwart breedte
+        - id: col-4_xs-12
+          name: Derde breedte
+        - id: col-6_xs-12
+          name: Halve breedte
+        - id: col-12
+          name: Volledige breedte
+
+  aspect_ratio:
+    type: select
+    label: Fotoverhouding
+    options:
+      values:
+        - id: portrait
+          name: Staand
+        - id: landscape
+          name: Liggend
+        - id: square
+          name: Vierkant
+
+
+  # Snippetinstellingen
 
   image_size_ratio:
     type: select
@@ -34,6 +217,10 @@ _inputs:
         - left
         - right
 
+
+# ==================================================
+# VISUAL EDITOR
+# ==================================================
 
 _editables:
   content:
@@ -60,6 +247,10 @@ _editables:
   cascade: true
 
 
+# ==================================================
+# SNIPPET DEFINITIONS
+# ==================================================
+
 _snippets_definitions:
   jekyll_liquid_format:
     root_value_delimiter: '='
@@ -79,6 +270,10 @@ _snippets_definitions:
       - ','
 
 
+# ==================================================
+# SNIPPET TEMPLATES
+# ==================================================
+
 _snippets_templates:
   jekyll_liquid_include:
     snippet: '{% include [[name]] [[args]] %}'
@@ -97,7 +292,14 @@ _snippets_templates:
             ref: jekyll_liquid_format
 
 
+# ==================================================
+# SNIPPETS
+# ==================================================
+
 _snippets:
+
+  # 3 IMAGE GALLERY
+
   image_grid:
     template: jekyll_liquid_include
     inline: false
@@ -108,16 +310,22 @@ _snippets:
       named_args:
         - editor_key: first_image
           type: image
+
         - editor_key: first_alt
           type: string
+
         - editor_key: second_image
           type: image
+
         - editor_key: second_alt
           type: string
+
         - editor_key: third_image
           type: image
+
         - editor_key: third_alt
           type: string
+
         - editor_key: image_size_ratio
           type: select
           options:
@@ -126,6 +334,9 @@ _snippets:
               - landscape
               - square
               - default
+
+
+  # FLOATING IMAGE
 
   floating_image:
     template: jekyll_liquid_include
@@ -137,11 +348,29 @@ _snippets:
       named_args:
         - editor_key: image
           type: image
+
         - editor_key: alt
           type: string
+
         - editor_key: float_direction
           type: select
           options:
             values:
               - left
               - right
+
+
+# ==================================================
+# STRUCTURES
+# ==================================================
+
+_structures:
+  project_gallery:
+    values:
+      - label: Projectfoto
+        icon: image
+        value:
+          description: ''
+          image: ''
+          column_size: col-4_xs-12
+          aspect_ratio: portrait
