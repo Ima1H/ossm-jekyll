@@ -216,15 +216,21 @@ $(document).ready(function() {
  
 
   
-  // lightGallery
-  
-  if (document.getElementById('lightgallery')) {
-    lightGallery(document.getElementById('lightgallery'), {
-      selector: 'a',
-      speed: 500,
-      download: false
+  // lightGallery - zoom functionality
+
+  document.querySelectorAll('#lightgallery, #lightgallery-voor')
+    .forEach(function(gallery) {
+
+      lightGallery(gallery, {
+        selector: 'a',
+        speed: 500,
+        download: false,
+        plugins: [lgZoom],
+        zoom: true,
+        actualSize: true
+      });
+
     });
-  }
 
   
   // Animate on scroll
