@@ -1,10 +1,10 @@
 collections:
- posts:
-   output: true
-   permalink: /projects/:year/:slug
+  posts:
+    output: true
+    permalink: /projects/:year/:slug
 
 # Site settings
-title: OntwerpStudio Soulmade
-description: ""
-url: "https://ossm.be"
+title: Ontwerpstudio Soulmade
+description: "Interieurarchitectuur op maat en merkbeleving in het Waasland door Lindsay Nevejans."
+url: "https://www.ossm.be"
 baseurl: ""

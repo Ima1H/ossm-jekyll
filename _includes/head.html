@@ -1,81 +1,122 @@
+
 <head>
-    <title> {{page.title}} </title>
 
-    <!-- This is the head of out html external resources and metadata: gridlex, fonts, etc -->
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+
     <!--------------------- SEO Metadata ----------------------->
-    <title> {{ page.seo.title | default: site.data.site-settings.seo.title }} </title> 
-    <meta name="description" content="{{ page.seo.description | default: site.data.site-settings.seo.description }}">
-    <meta name="keywords" content="{{ page.seo.keywords | default: site.data.site-settings.seo.keywords }}">
 
-    {% if page.seo.hide-from-google == true %}
+    {% assign seo_defaults = site.data.site-settings.seo %}
+    {% assign seo_title = page.seo.title | default: page.title | default: seo_defaults.title | default: site.title %}
+    {% assign seo_description = page.seo.description | default: page.description | default: seo_defaults.description | default: site.description %}
+    {% assign seo_image = page.seo.social_image | default: page.featured_image | default: seo_defaults.social_image %}
+    {% assign seo_author = page.author | default: seo_defaults.author | default: "Lindsay Nevejans" %}
+    {% assign seo_site_name = seo_defaults.site_name | default: "Ontwerpstudio Soulmade" %}
+    {% assign canonical_url = page.url | replace: 'index.html', '' | absolute_url %}
+
+    <title>{{ seo_title | escape }}</title>
+
+    <meta name="description" content="{{ seo_description | strip_html | strip_newlines | normalize_whitespace | escape }}">
+    <meta name="author" content="{{ seo_author | escape }}">
+
+    {% if page.seo.hide-from-google == true or page.collection == 'drafts' %}
         <meta name="robots" content="noindex, nofollow">
     {% else %}
-        <meta name="robots" content="index, follow">
+        <meta name="robots" content="index, follow, max-image-preview:large">
+        <link rel="canonical" href="{{ canonical_url | escape }}">
     {% endif %}
 
+
+    <!------------ Structured data ------------>
+
+    {% include structured-data.html %}
+
     <!------------ Google Analytics ------------>
+
     <!-- Google tag (gtag.js)- look in the include personal tracking scripts -->
-        
 
 
-    <!------------  Social media sharing META Tags ------------>
-    <meta property="og:title" content="{{ page.title | default: site.data.site-settings.seo.title }}">
-    <meta property="og:description" content="{{ page.seo.description | default: site.data.site-settings.seo.description }}"> 
-    <meta property="og:image" content="{{ page.seo.social_image | default: site.data.site-settings.seo.social_image }}">
-    <meta property="og:url" content="{{ site.url }}{{ page.url }}">
-    <meta name="twitter:card" content="{{ page.seo.twitter_card | default: site.data.site-settings.seo.twitter_card }}">
-    <meta name="og:site_name" content="{{ site.data.site-settings.seo.site_name }}">
-    <link rel="icon" type="image/png" href="{{ site.data.site-settings.seo.favicon_image }}">
+    <!------------ Social media sharing META Tags ------------>
+
+    <meta property="og:locale" content="nl_BE">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="{{ seo_site_name | escape }}">
+    <meta property="og:title" content="{{ seo_title | escape }}">
+    <meta property="og:description" content="{{ seo_description | strip_html | strip_newlines | normalize_whitespace | escape }}">
+    <meta property="og:url" content="{{ canonical_url | escape }}">
+
+    {% if seo_image and seo_image != empty %}
+        <meta property="og:image" content="{{ seo_image | absolute_url | escape }}">
+    {% endif %}
+
+    <meta name="twitter:card" content="{{ page.seo.twitter_card | default: seo_defaults.twitter_card | default: 'summary_large_image' }}">
+    <meta name="twitter:title" content="{{ seo_title | escape }}">
+    <meta name="twitter:description" content="{{ seo_description | strip_html | normalize_whitespace | escape }}">
+
+    {% if seo_image and seo_image != empty %}
+        <meta name="twitter:image" content="{{ seo_image | absolute_url | escape }}">
+    {% endif %}
+
 
     <!------------ Pinterest Meta Tags ------------>
-    <meta property="article:author" content="{{ page.author | default: site.seo.author }}" />
+
+    <meta property="article:author" content="{{ seo_author | escape }}" />
     <meta name="p:domain_verify" content="bdca2d72bf56071c3d4fed8ce196bfb8"/>
 
-    
-    <!-- This is our font awesome icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"                 integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    
-    <!-- This is our grid stylesheet  -->
+
+    <!------------ Font awesome icons ------------>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <!------------ Gridlex stylesheet ------------>
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/gridlex/2.7.1/gridlex.min.css" />
-    
-    <!-- This is our google font stylesheet Montserrat & Work Sans -->
-   <link rel="preconnect" href="https://fonts.googleapis.com">
+
+
+    <!------------ Google fonts - Montserrat & Work Sans ------------>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 
-     <!-- This is our adobe font stylesheet (300, 400, 700 & 800) -->
+
+    <!------------ Adobe fonts ------------>
+
     <link rel="stylesheet" href="https://use.typekit.net/jny5hhz.css">
 
-    <!-- This is our viewport meta to make the site responsive -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <!-- metadata for favicon -->
+    <!------------ Metadata for favicon ------------>
+
     <link rel="icon" type="image/png" href="/icons/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="/icons/favicon.svg" />
     <link rel="shortcut icon" href="/icons/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
     <meta name="apple-mobile-web-app-title" content="OSSM" />
     <link rel="manifest" href="/icons/site.webmanifest" />
-    
-    <!--- Main CSS that handles all the functionality --->
+
+
+    <!------------ Slick carousel ------------>
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.css" integrity="sha512-wR4oNhLBHf7smjy0K4oqzdWumd+r5/+6QO/vDda76MW5iug4PT7v86FoEkySIJft3XA0Ae6axhIvHrqwm793Nw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    
-    <!--- Slick theme that handles the way everything slides. Optional but very helpful --->
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" integrity="sha512-17EgCFERpgZKcm0j0fEq1YCJuyAWdz9KUtv1EjVuaOz8pDnh/0nZxmU6BBXwaaxqoi9PQXnRWqlcDB027hgv9A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    
-    <!-- Animate on scroll -->
+
+
+    <!------------ Animate on scroll ------------>
+
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
-    
-    <!-- CSS3 Animation bouncing arrow down (linear move)  -->
-    <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>CSS3 Animation - Bouncing arrow down (linear move)</title>
-    <link href="/styles.css" rel="stylesheet" />
-    
-    <!-- Lightgallery for pop-ups  -->
+
+
+    <!------------ Lightgallery for pop-ups ------------>
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.1.8/css/lightgallery-bundle.min.css" integrity="sha512-7xAjdVc23n18sYEAZKa79271IRUS1XzylIyJ8feyXvjrbbr4oId92993EiGTAP63Ob6KplRnmbNmBOg6bpLjYw==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
-    
-    <!-- This is our css stylesheet, this always goes last -->
+
+
+    <!------------ Main stylesheet ------------>
+
     <link rel="stylesheet" href="/styles.css">
+
 </head>

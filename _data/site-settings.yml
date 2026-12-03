@@ -1,15 +1,31 @@
 seo:
-  site_name: OSSM
-  title: 
-  description: 
-  keywords: 
-  social_image: 
+  site_name: OSSM - Ontwerpstudio Soulmade
+  title: Interieurarchitect Waasland | OSSM - Ontwerpstudio Soulmade
+  description: OSSM (Ontwerpstudio Soulmade) is de ontwerpstudio van interieurarchitect Lindsay Nevejans. Persoonlijke interieurarchitectuur op maat, interieuradvies, totaalontwerp en merkbeleving in het Waasland.
+  keywords:
+    - OSSM
+    - Ontwerpstudio Soulmade
+    - Soulmade
+    - Lindsay Nevejans
+    - interieurarchitect Waasland
+    - interieurarchitect Beveren
+    - interieurarchitectuur op maat
+    - interieuradvies
+    - interieurontwerp
+    - merkbeleving
+    - grafisch ontwerp
+  social_image: /images/bynouchka-160224-lindsay-4.jpg
   author: Lindsay Nevejans
   favicon_image: /icons/favicon.svg
+  twitter_card: summary_large_image
+
 social:
-  instagram_username: 
-  facebook_url: 
+  instagram_username:
+  facebook_url:
   twitter_username:
+  pinterest_url:
+  linkedin_url:
+
 design:
   dark-text_color:
   medium-text_color:

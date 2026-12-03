@@ -1,0 +1,209 @@
+
+<!-------------------------- Structured data ------------------------------->
+
+{% unless page.collection == 'drafts' or page.seo.hide-from-google == true %}
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "LocalBusiness",
+            "@id": "{{ site.url }}/#organization",
+            "name": "OSSM - Ontwerpstudio Soulmade",
+            "alternateName": [
+                "OSSM",
+                "Ontwerpstudio Soulmade",
+                "Soulmade"
+            ],
+            "url": "{{ site.url }}/",
+            "description": {{ site.data.site-settings.seo.description | jsonify }},
+            "logo": "{{ '/images/ossm-primary-logo.png' | absolute_url }}",
+            "image": {{ site.data.site-settings.seo.social_image | absolute_url | jsonify }},
+            "telephone": "+32499610604",
+            "email": "hallo@ossm.be",
+            "vatID": "BE0830698102",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Populierenlaan 13",
+                "postalCode": "2070",
+                "addressLocality": "Burcht",
+                "addressCountry": "BE"
+            },
+            "hasMap": "https://maps.app.goo.gl/3C6VeHKQKuxJpRe57",
+            "sameAs": [
+                "https://www.facebook.com/ontwerpstudioSoulMade/",
+                "https://www.instagram.com/ontwerpstudio_soulmade/",
+                "https://www.pinterest.com/ontwerpstudioSoulMade/"
+            ],
+            "founder": {
+                "@id": "{{ site.url }}/#lindsay-nevejans"
+            },
+            "areaServed": {
+                "@type": "Place",
+                "name": "Waasland",
+                "containedInPlace": {
+                    "@type": "Country",
+                    "name": "België"
+                }
+            },
+            "knowsAbout": [
+                "Interieurarchitectuur",
+                "Interieuradvies",
+                "Interieurontwerp",
+                "Totaalontwerp",
+                "Maatwerk",
+                "Merkbeleving",
+                "Branding",
+                "Grafisch ontwerp",
+                "Visuele identiteit"
+            ],
+            "hasOfferCatalog": {
+                "@type": "OfferCatalog",
+                "name": "Diensten van OSSM",
+                "itemListElement": [
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@id": "{{ site.url }}/#interieurarchitectuur"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@id": "{{ site.url }}/#interieuradvies"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@id": "{{ site.url }}/#merkbeleving"
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "@type": "Person",
+            "@id": "{{ site.url }}/#lindsay-nevejans",
+            "name": "Lindsay Nevejans",
+            "jobTitle": "Interieurarchitect",
+            "url": "{{ site.url }}/over-ons.html",
+            "image": "{{ '/images/bynouchka-160224-lindsay-4.jpg' | absolute_url }}",
+            "worksFor": {
+                "@id": "{{ site.url }}/#organization"
+            },
+            "sameAs": [
+                "https://www.linkedin.com/in/lindsay-nevejans-6654814a/"
+            ],
+            "knowsAbout": [
+                "Interieurarchitectuur",
+                "Interieuradvies",
+                "Interieurontwerp",
+                "Branding",
+                "Merkbeleving"
+            ]
+        },
+        {
+            "@type": "WebSite",
+            "@id": "{{ site.url }}/#website",
+            "url": "{{ site.url }}/",
+            "name": "OSSM",
+            "alternateName": "Ontwerpstudio Soulmade",
+            "inLanguage": "nl-BE",
+            "publisher": {
+                "@id": "{{ site.url }}/#organization"
+            }
+        },
+        {
+            "@type": "Service",
+            "@id": "{{ site.url }}/#interieurarchitectuur",
+            "name": "Interieurarchitectuur op maat",
+            "serviceType": "Interieurarchitectuur",
+            "description": "Persoonlijke interieurontwerpen en totaalconcepten voor particulieren en ondernemers, afgestemd op hun levensstijl, wensen en noden.",
+            "url": "{{ site.url }}/aanbod.html#interieur",
+            "provider": {
+                "@id": "{{ site.url }}/#organization"
+            },
+            "areaServed": {
+                "@type": "Place",
+                "name": "Waasland"
+            }
+        },
+        {
+            "@type": "Service",
+            "@id": "{{ site.url }}/#interieuradvies",
+            "name": "Interieuradvies",
+            "serviceType": "Interieuradvies",
+            "description": "Persoonlijk interieuradvies via adviessessies, brainstormsessies en plananalyses.",
+            "url": "{{ site.url }}/interieur.html",
+            "provider": {
+                "@id": "{{ site.url }}/#organization"
+            },
+            "areaServed": {
+                "@type": "Place",
+                "name": "Waasland"
+            }
+        },
+        {
+            "@type": "Service",
+            "@id": "{{ site.url }}/#merkbeleving",
+            "name": "Branding en merkbeleving",
+            "serviceType": "Branding en grafisch ontwerp",
+            "description": "Ontwikkeling van een herkenbare visuele identiteit voor ondernemers, waarbij branding en interieur op elkaar worden afgestemd.",
+            "url": "{{ site.url }}/merkbeleving.html",
+            "provider": {
+                "@id": "{{ site.url }}/#organization"
+            }
+        },
+        {
+            "@type": "WebPage",
+            "@id": "{{ canonical_url }}#webpage",
+            "url": {{ canonical_url | jsonify }},
+            "name": {{ seo_title | jsonify }},
+            "description": {{ seo_description | strip_html | normalize_whitespace | jsonify }},
+            "inLanguage": "nl-BE",
+            "isPartOf": {
+                "@id": "{{ site.url }}/#website"
+            },
+            "publisher": {
+                "@id": "{{ site.url }}/#organization"
+            }
+            {% if page.collection == 'posts' %}
+            ,
+            "mainEntity": {
+                "@id": "{{ canonical_url }}#project"
+            }
+            {% endif %}
+        }
+        {% if page.collection == 'posts' %}
+        ,
+        {
+            "@type": "CreativeWork",
+            "@id": "{{ canonical_url }}#project",
+            "name": {{ page.title | jsonify }},
+            "description": {{ seo_description | strip_html | normalize_whitespace | jsonify }},
+            "url": {{ canonical_url | jsonify }},
+            "inLanguage": "nl-BE",
+            "creator": {
+                "@id": "{{ site.url }}/#organization"
+            },
+            "author": {
+                "@id": "{{ site.url }}/#lindsay-nevejans"
+            },
+            "datePublished": "{{ page.date | date_to_xmlschema }}",
+            "genre": {{ page.categories | jsonify }},
+            "mainEntityOfPage": {
+                "@id": "{{ canonical_url }}#webpage"
+            }
+            {% if page.featured_image and page.featured_image != '' %}
+            ,
+            "image": {{ page.featured_image | absolute_url | jsonify }}
+            {% endif %}
+        }
+        {% endif %}
+    ]
+}
+</script>
+
+{% endunless %}
