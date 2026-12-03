@@ -88,11 +88,8 @@ project_voor:
     column_size: col-6_xs-12
     aspect_ratio: landscape
 seo:
-  title: Renovatie EMZ in Zwijndrecht
-  description: >-
-    Een warme gezinswoning kreeg een serene, hedendaagse make-over met lichte
-    materialen, slimme indelingen en doordachte ontwerpen die functionaliteit en
-    rust perfect combineren.
+  title: "Compacte rijwoning met maatwerk in Melsele | OSSM"
+  description: "Slim interieurontwerp voor een kleine rijwoning in Melsele, met notelaar, een keuken met schiereiland en geïntegreerde opbergruimte op maat."
   social_image: /uploads/vof-11.jpg
   keywords:
     - interieurarchitectuur

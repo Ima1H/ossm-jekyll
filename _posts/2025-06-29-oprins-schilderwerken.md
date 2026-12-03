@@ -13,9 +13,8 @@ review: false
 featured_image: /uploads/ops-1.png
 project:
 seo:
-  title: OPRINS Schilderwerken
-  description: >-
-    Een opvallend en herkenbaar logo voor Oprins Schilderwerken, waarin naam en vakmanschap slim samensmelten tot een speels maar helder beeldmerk.
+  title: "Logo-ontwerp voor Oprins Schilderwerken | OSSM"
+  description: "Een opvallend logo voor Oprins Schilderwerken waarin een kroon, verfborstel en bedrijfsnaam op een creatieve manier samenkomen."
   social_image: /uploads/ops-1.png
   keywords:
   - logo ontwerp

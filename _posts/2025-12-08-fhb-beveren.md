@@ -56,9 +56,8 @@ project_na:
     aspect_ratio: landscape
 project_voor:
 seo:
-  title: FHB - Beveren
-  description: >-
-    Een nieuwbouwwoning werd tot in de bouwfase doordacht uitgewerkt met licht, warm advies, 3D-inzichten en maatwerk dat comfort, stijl en gezinsleven perfect verenigt.
+  title: "Modern landelijk interieur in Beveren | OSSM"
+  description: "Interieuradvies voor een nieuwbouwwoning in Beveren, met een modern landelijke stijl, 3D-ontwerpen, maatwerk en een warme gezinsbadkamer."
   social_image: /uploads/fhb-10.jpg
   keywords:
     - interieurarchitectuur

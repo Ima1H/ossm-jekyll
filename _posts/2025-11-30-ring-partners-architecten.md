@@ -20,8 +20,8 @@ project:
     column_size: col-6_xs-12
     aspect_ratio: landscape
 seo:
-  title: RING PARTNERS architecten
-  description: Een krachtig en uitgepuurd logo voor een vrouwelijk architectenduo, waarin een zachte roze toets en contrasterend groen hun identiteit en visie versterken.
+  title: "Logo en huisstijl voor Ring Partners Architecten | OSSM"
+  description: "Een krachtige visuele identiteit voor een architectenduo in Rupelmonde, met een uitgepuurd logo en een verrassende combinatie van roze en groen."
   social_image: /uploads/rpa-2.jpg
   keywords: 
   hide-from-google: false

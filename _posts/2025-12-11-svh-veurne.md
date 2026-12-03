@@ -48,9 +48,8 @@ project_voor:
     column_size: col-4_xs-12
     aspect_ratio: portrait
 seo:
-  title: Renovatie EMZ in Zwijndrecht
-  description: >-
-    Een verouderde badkamer werd een rustig, warm en luxueus geheel dankzij doordacht maatwerk, zachte materialen en een ontwerp dat functionaliteit en persoonlijke beleving mooi samenbrengt.
+  title: "Badkamerrenovatie op maat in Veurne | OSSM"
+  description: "Ontdek een warm en minimalistisch badkamerontwerp in Veurne met dubbele lavabo, ruime douche, zachte beigetinten en een luxueuze hotelsfeer."
   social_image: /uploads/svh-7.jpg
   keywords:
     - interieurarchitectuur

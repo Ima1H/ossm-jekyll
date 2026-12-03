@@ -97,11 +97,8 @@ project_voor:
     column_size: col-6_xs-12
     aspect_ratio: landscape
 seo:
-  title: Renovatie EMZ in Zwijndrecht
-  description: >-
-    Een warme gezinswoning kreeg een serene, hedendaagse make-over met lichte
-    materialen, slimme indelingen en doordachte ontwerpen die functionaliteit en
-    rust perfect combineren.
+  title: "Woningrenovatie in Zwijndrecht | OSSM"
+  description: "Ontdek deze woningrenovatie in Zwijndrecht met een vernieuwde keuken, slimme wasberging en serene badkamer in hout en microcement."
   social_image: /uploads/emz-14.jpg
   keywords:
     - interieurarchitectuur

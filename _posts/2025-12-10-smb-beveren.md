@@ -76,9 +76,8 @@ project_voor:
     column_size: col-6_xs-12
     aspect_ratio: landscape
 seo:
-  title: Renovatie EMZ in Zwijndrecht
-  description: >-
-    Een lastige eetkamerzone groeide uit tot een warm en evenwichtig geheel dankzij doordacht maatwerk, lichte materialen en een indeling die de leefruimte eindelijk volledig doet kloppen.
+  title: "Eetkamerontwerp met maatwerk in Beveren | OSSM"
+  description: "Een gezellige eetkamer in Beveren met doordacht maatwerk, warme materialen en 3D-visualisaties die de eetkamer en leefruimte verbinden."
   social_image: /uploads/smb-14.png
   keywords:
     - interieurarchitectuur

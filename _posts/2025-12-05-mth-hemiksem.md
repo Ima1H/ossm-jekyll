@@ -64,9 +64,8 @@ project_voor:
     column_size: col-6_xs-12
     aspect_ratio: landscape
 seo:
-  title: MTH - HEMIKSEM
-  description: >-
-    Een verwaarloosde woning werd hertekend tot een warme, logische en gezinsvriendelijke thuis dankzij een nieuwe indeling, centraal geplaatste keuken en verbindend maatwerk.
+  title: "Totaalrenovatie van een woning in Hemiksem | OSSM"
+  description: "Een doordacht renovatieontwerp in Hemiksem met een nieuwe planindeling, open keuken, geïntegreerd maatwerk en een gezinsvriendelijke leefruimte."
   social_image: /uploads/mth-2.png
   keywords:
     - interieurarchitectuur

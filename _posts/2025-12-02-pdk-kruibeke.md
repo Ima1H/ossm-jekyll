@@ -31,11 +31,8 @@ project_na:
     aspect_ratio: landscape
 project_voor:
 seo:
-  title: Renovatie EMZ in Zwijndrecht
-  description: >-
-    Een warme gezinswoning kreeg een serene, hedendaagse make-over met lichte
-    materialen, slimme indelingen en doordachte ontwerpen die functionaliteit en
-    rust perfect combineren.
+  title: "Polyvalent zolderontwerp in Kruibeke | OSSM"
+  description: "Een flexibel zolderontwerp in Kruibeke voor een toonzaal, kantoor en toekomstig appartement, met maatwerk in gerookt eiken en travertijn."
   social_image: /uploads/pdk-4.png
   keywords:
     - interieurarchitectuur

@@ -36,9 +36,8 @@ project_na:
     aspect_ratio: landscape
 project_voor:
 seo:
-  title: JDB - RUPELMONDE
-  description: >-
-    Een kleine, moeilijk in te delen kinderkamer werd omgevormd tot een volwaardige tienerkamer dankzij slim maatwerk, een mezzanine en een indeling die elke centimeter optimaal benut.
+  title: "Tienerkamer met mezzanine in Rupelmonde | OSSM"
+  description: "Een kleine tienerkamer onder een schuin dak in Rupelmonde, optimaal ingericht met een mezzanine, bureau, kleerkast en lavabomeubel op maat."
   social_image: /uploads/jdb-1.png
   keywords:
     - interieurarchitectuur

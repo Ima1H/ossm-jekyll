@@ -56,9 +56,8 @@ project_voor:
     column_size: col-6_xs-12
     aspect_ratio: landscape
 seo:
-  title: KJB Burcht
-  description: >-
-    Een nieuw appartement kreeg een donkere maar lichte en gezellige uitstraling dankzij doordacht maatwerk, slimme herwerking van de keuken en een 3D-ontwerp dat elke keuze tastbaar maakte.
+  title: "Appartement inrichten in Zwijndrecht | OSSM"
+  description: "Een warm appartement met donker eiken maatwerk, een vernieuwde uitstraling van de bestaande keuken en 3D-interieurontwerp voor doordachte keuzes."
   social_image: /uploads/kjb-10.jpeg
   keywords:
     - interieurarchitectuur

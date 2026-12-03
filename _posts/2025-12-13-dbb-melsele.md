@@ -96,8 +96,8 @@ project_na:
     aspect_ratio: landscape
 project_voor: 
 seo:
-  title: DBB - Melsele
-  description: Nog vóór de bouw startte, werd deze woning doordacht hertekend en ingericht in een warme Scandinavische stijl.
+  title: "Scandinavisch interieurontwerp in Melsele | OSSM"
+  description: "Een Scandinavische nieuwbouwwoning in Melsele met doordachte planindeling, eiken maatwerk, gietvloeren en een geïntegreerd verlichtingsplan."
   social_image: /uploads/dbb-5.jpeg
   keywords:
   hide-from-google: false

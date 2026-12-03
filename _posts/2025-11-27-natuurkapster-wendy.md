@@ -24,8 +24,8 @@ project:
     column_size: col-4_xs-12
     aspect_ratio: portrait
 seo:
-  title: NATUURKAPSTER WENDY
-  description: Logo ontwerp
+  title: "Logo-ontwerp voor een natuurlijk kapsalon | OSSM"
+  description: "Een persoonlijk logo voor Natuurkapster Wendy, waarin een klaproos, aster en kapsel samenkomen als verwijzing naar natuur, gezin en vakmanschap."
   social_image: /uploads/wlb-3.png
   keywords:
   - logo

@@ -24,11 +24,8 @@ project_na:
     aspect_ratio: landscape
 project_voor:
 seo:
-  title: Renovatie EMZ in Zwijndrecht
-  description: >-
-    Een warme gezinswoning kreeg een serene, hedendaagse make-over met lichte
-    materialen, slimme indelingen en doordachte ontwerpen die functionaliteit en
-    rust perfect combineren.
+  title: "Badkamermeubel op maat in Melsele | OSSM"
+  description: "Een maatwerk badkamermeubel in Melsele met dubbele lavabo, geïntegreerde verwarming, ruime opbergruimte en een tijdloze uitstraling."
   social_image: /uploads/jgm-2.jpeg
   keywords:
     - interieurarchitectuur

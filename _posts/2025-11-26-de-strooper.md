@@ -24,8 +24,8 @@ project:
     column_size: col-4_xs-12
     aspect_ratio: portrait
 seo:
-  title: DE STROOPER - IJS EN GEBAK
-  description: Logo ontwerp
+  title: "Logo-ontwerp voor De Strooper ijs en gebak | OSSM"
+  description: "Een speels logo voor De Strooper, geïnspireerd op ambachtelijk ijs en gebak, met een uitgepuurd taartbeeldmerk en een zachte pistachekleur."
   social_image: /uploads/dsb-1.jpg
   keywords:
   - logo

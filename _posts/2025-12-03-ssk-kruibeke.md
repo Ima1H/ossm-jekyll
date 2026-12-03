@@ -37,9 +37,8 @@ project_voor:
     aspect_ratio: landscape
 project_voor:
 seo:
-  title: Renovatie EMZ in Zwijndrecht
-  description: >-
-    Een rommelige inkomhal werd een lichte, praktische en sfeervolle ruimte dankzij slim maatwerk, warme houten accenten en een indeling die perfect aansluit bij het gezinsleven.
+  title: "Inkomhal met maatwerk in Kruibeke | OSSM"
+  description: "Een kleine inkomhal in Kruibeke krijgt een slimme indeling met een opbergkast op maat, houten accenten en geïntegreerde valbescherming."
   social_image: /uploads/ssk-5.png
   keywords:
     - interieurarchitectuur

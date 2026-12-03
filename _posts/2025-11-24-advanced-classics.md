@@ -20,8 +20,8 @@ project:
     column_size: col-6_xs-12
     aspect_ratio: landscape
 seo:
-  title: ADVANCED CLASSICS
-  description: Logo ontwerp
+  title: "Logo-ontwerp voor Advanced Classics | OSSM"
+  description: "Een modern logo voor Advanced Classics, gespecialiseerd in het onderhoud van oldtimers en youngtimers en de ombouw naar elektrische wagens."
   social_image: /uploads/adv-2.png
   keywords:
   - logo
