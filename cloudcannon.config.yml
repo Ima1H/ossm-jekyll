@@ -1,209 +1,158 @@
-
 # ==================================================
 # COLLECTIONS
 # ==================================================
-
 collections_config:
-  
   posts:
     path: _posts
     name: Projecten
     output: true
     icon: work
-
     schemas:
       interieur:
         name: Interieurarchitectuur
         path: .cloudcannon/schemas/interieur.md
         icon: chair
-
       branding:
         name: Branding
         path: .cloudcannon/schemas/branding.md
         icon: palette
-
     create:
       path: >-
         [relative_base_path]/{date|year}-{date|month}-{date|day}-{title|slugify}.[ext]
-
-
   drafts:
     path: _drafts
     name: Concepten
     output: true
     url: /drafts/[slug].html
     icon: stylus_pencil
-
     schemas:
       interieur:
         name: Interieurarchitectuur
         path: .cloudcannon/schemas/interieur.md
         icon: chair
-
       branding:
         name: Branding
         path: .cloudcannon/schemas/branding.md
         icon: palette
-
     create:
       path: >-
         [relative_base_path]/{title|slugify}.[ext]
       publish_to: posts
-
     disable_add: false
     disable_add_folder: false
     disable_file_actions: false
-
   pages:
     path: ''
     name: Pagina's
     output: true
     filter: strict
     icon: wysiwyg
-
   data:
     path: _data
     name: Sitegegevens
     output: false
     icon: settings
-
-
 # ==================================================
 # COLLECTION GROUPS
 # ==================================================
-
 collection_groups:
   - heading: Website
     collections:
       - pages
-
   - heading: Portfolio
     collections:
       - posts
       - drafts
-
   - heading: Instellingen
     collections:
       - data
-
-
 # ==================================================
 # INPUTS
 # ==================================================
-
 _inputs:
-
-  # Algemene projectgegevens
-
+# Algemene projectgegevens
   title:
     type: text
     label: Projecttitel
-
   date:
     type: date
     label: Publicatiedatum
-
   client:
     type: text
     label: Klant
-
   author:
     type: text
     label: Auteur
-
   description:
     type: textarea
     label: Omschrijving
-
   testimonial:
     type: textarea
     label: Klantengetuigenis
-
   featured:
     type: checkbox
     label: Uitgelicht project
-
   review:
     type: checkbox
     label: Review tonen
-
   categories:
     type: multiselect
     options:
       allow_create: true
       empty_type: array
     cascade: true
-
   tags:
     type: multiselect
     options:
       allow_create: true
       empty_type: array
     cascade: true
-
   # SEO-instellingen
-
-  keywords:
+  seo.keywords:
     type: array
     label: Zoekwoorden
-    options:
-      empty_type: array
-
-  "keywords[*]":
+  "seo.keywords[*]":
     type: text
-
-  social_image:
+  seo.social_image:
     type: image
     label: Social media afbeelding
-
-  hide-from-google:
+  seo.hide-from-google:
     type: checkbox
     label: Verbergen voor Google
 
-  # Projectafbeeldingen
-
+# Projectafbeeldingen
   featured_image:
     type: image
     label: Hoofdafbeelding
-
   left_image:
     type: image
     label: Linker bannerfoto
-
   right_image:
     type: image
     label: Rechter bannerfoto
-
   image:
     type: image
     label: Afbeelding
-
   images:
     type: array
     options:
       structures: _structures.images
-
-
-  # Projectgalerijen
-
+# Projectgalerijen
   project_na:
     type: array
     label: Foto's na
     options:
       structures: _structures.project_gallery
-
   project_voor:
     type: array
     label: Foto's vooraf
     options:
       structures: _structures.project_gallery
-
   project:
     type: array
     label: Projectgalerij
     options:
       structures: _structures.project_gallery
-
   column_size:
     type: select
     label: Fotobreedte
@@ -217,7 +166,6 @@ _inputs:
           name: Halve breedte
         - id: col-12
           name: Volledige breedte
-
   aspect_ratio:
     type: select
     label: Fotoverhouding
@@ -229,39 +177,53 @@ _inputs:
           name: Liggend
         - id: square
           name: Vierkant
-
-
   # Snippetinstellingen
-
+  first_image:
+    type: image
+    label: Eerste afbeelding
+  first_alt:
+    type: text
+    label: Eerste afbeeldingsomschrijving
+  second_image:
+    type: image
+    label: Tweede afbeelding
+  second_alt:
+    type: text
+    label: Tweede afbeeldingsomschrijving
+  third_image:
+    type: image
+    label: Derde afbeelding
+  third_alt:
+    type: text
+    label: Derde afbeeldingsomschrijving
+  alt:
+    type: text
+    label: Afbeeldingsomschrijving
   image_size_ratio:
     type: select
+    label: Fotoverhouding
     options:
       values:
         - portrait
         - landscape
         - square
         - default
-
   float_direction:
     type: select
+    label: Positie afbeelding
     options:
       values:
         - left
         - right
 
-
-
 # ==================================================
 # VISUAL EDITOR
 # ==================================================
-
 _editables:
   content:
-
-    # Headings
+# Headings
     format: p h1 h2 h3 h4 h5 h6
-
-    # Text formatting
+# Text formatting
     bold: true
     italic: true
     underline: true
@@ -270,8 +232,7 @@ _editables:
     superscript: true
     removeformat: true
     copyformatting: true
-
-    # Text alignment - OSSM classes
+# Text alignment - OSSM classes
     align:
       default: left
       left: true
@@ -283,42 +244,32 @@ _editables:
         center: text-center
         right: text-right
         justify: text-justify
-
-    # Lists
+# Lists
     numberedlist: true
     bulletedlist: true
     indent: true
     outdent: true
-
-    # Content
+# Content
     blockquote: true
     horizontalrule: true
     table: true
     link: true
     image: true
     embed: true
-
-    # Code
+# Code
     code: true
-
-    # History
+# History
     undo: true
     redo: true
-
-    # Custom snippets
+# Custom snippets
     snippet: true
-
-    # OSSM stylesheet
+# OSSM stylesheet
     styles: /editor.css
-
-    # Protect custom HTML
+# Protect custom HTML
     allow_custom_markup: false
-
-
 # ==================================================
 # SNIPPET DEFINITIONS
 # ==================================================
-
 _snippets_definitions:
   jekyll_liquid_format:
     root_value_delimiter: '='
@@ -336,12 +287,9 @@ _snippets_definitions:
       - '-%}'
       - '}}'
       - ','
-
-
 # ==================================================
 # SNIPPET TEMPLATES
 # ==================================================
-
 _snippets_templates:
   jekyll_liquid_include:
     snippet: '{% include [[name]] [[args]] %}'
@@ -358,80 +306,70 @@ _snippets_templates:
             ref: named_args
           format:
             ref: jekyll_liquid_format
-
-
 # ==================================================
 # SNIPPETS
 # ==================================================
-
 _snippets:
-
-  # 3 IMAGE GALLERY
-
+# 3 IMAGE GALLERY
   image_grid:
     template: jekyll_liquid_include
     inline: false
     preview:
-      text: 3 image gallery
+      text: Fotogalerij
     definitions:
       include_name: snippets/imgGallery3.html
       named_args:
         - editor_key: first_image
-          type: image
-
+          type: string
+          default: ''
         - editor_key: first_alt
           type: string
-
+          optional: true
+          default: ''
         - editor_key: second_image
-          type: image
-
+          type: string
+          optional: true
+          default: ''
         - editor_key: second_alt
           type: string
-
+          optional: true
+          default: ''
         - editor_key: third_image
-          type: image
-
+          type: string
+          optional: true
+          default: ''
         - editor_key: third_alt
           type: string
-
+          optional: true
+          default: ''
         - editor_key: image_size_ratio
-          type: select
-          options:
-            values:
-              - portrait
-              - landscape
-              - square
-              - default
-
-
-  # FLOATING IMAGE
-
+          type: string
+          optional: true
+          default: square
+# FLOATING IMAGE
   floating_image:
     template: jekyll_liquid_include
     inline: true
     preview:
-      text: Floating image
+      text: Zwevende afbeelding
     definitions:
       include_name: snippets/image-float.html
       named_args:
         - editor_key: image
-          type: image
-
+          type: string
+          default: ''
         - editor_key: alt
           type: string
-
+          optional: true
+          default: ''
         - editor_key: float_direction
-          type: select
-          options:
-            values:
-              - left
-              - right
-
+          type: string
+          optional: true
+          default: left
 
 # ==================================================
 # STRUCTURES
 # ==================================================
-
 _structures:
   project_gallery:
     values:
