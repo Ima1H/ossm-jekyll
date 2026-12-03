@@ -1,33 +1,28 @@
 $(document).ready(function() {
 
-  // Accordion functionality
-  $('.accordion input').on('change', function() {
-    if ($(this).is(':checked')) {
-      // Close other accordion sections
-      $('.accordion input').not(this).prop('checked', false);
+    // FAQ Accordion functionality
 
-      // Set other chevrons to point down
-      $('.accordion input').not(this)
-        .next('.accordion-title')
-        .find('.chevron i')
-        .removeClass('fa-chevron-up')
-        .addClass('fa-chevron-down');
+  document.querySelectorAll('#faq details.tab')
+    .forEach(function(item) {
 
-      // Set current chevron to point up
-      $(this)
-        .next('.accordion-title')
-        .find('.chevron i')
-        .removeClass('fa-chevron-down')
-        .addClass('fa-chevron-up');
-    } else {
-      // If unchecked, set chevron to down
-      $(this)
-        .next('.accordion-title')
-        .find('.chevron i')
-        .removeClass('fa-chevron-up')
-        .addClass('fa-chevron-down');
-    }
-  });
+      item.addEventListener('toggle', function() {
+
+        if (item.open) {
+
+          document.querySelectorAll('#faq details.tab')
+            .forEach(function(otherItem) {
+
+              if (otherItem !== item && otherItem.open) {
+                otherItem.open = false;
+              }
+
+            });
+
+        }
+
+      });
+
+    });
 
   
   // Hamburger menu
@@ -216,21 +211,22 @@ $(document).ready(function() {
  
 
   
-  // lightGallery - zoom functionality
+   // lightGallery - zoom functionality
 
-  document.querySelectorAll('#lightgallery, #lightgallery-voor')
-    .forEach(function(gallery) {
+  document.querySelectorAll(
+    '#lightgallery, #lightgallery-voor, #lightgallery-faq-interieur, #lightgallery-faq-merkbeleving'
+  ).forEach(function(gallery) {
 
-      lightGallery(gallery, {
-        selector: 'a',
-        speed: 500,
-        download: false,
-        plugins: [lgZoom],
-        zoom: true,
-        actualSize: true
-      });
-
+    lightGallery(gallery, {
+      selector: 'a',
+      speed: 500,
+      download: false,
+      plugins: typeof lgZoom !== 'undefined' ? [lgZoom] : [],
+      zoom: true,
+      actualSize: true
     });
+
+  });
 
   
   // Animate on scroll

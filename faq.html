@@ -36,7 +36,7 @@ faq:
  - id-question: tab-question-9
    question: Hoe verloopt het ontwerpproces voor interieurarchitectuur van begin tot eind?
    answer: >
-    <div id="lightgallery">
+    <div id="lightgallery-faq-interieur">
       <a href="/images/samenwerking-interieur.jpg">
         <img 
           src="/images/samenwerking-interieur.jpg"
@@ -52,13 +52,13 @@ faq:
    question: Welke bestanden krijg ik van mijn grafisch ontwerp?
    answer: Je krijgt van ons altijd een drukklare PDF in High Resolution. Uiteraard is dit niet bij elk soort grafisch design mogelijk. Wanneer we een huisstijl voor je hebben ontworpen, ontvang je dit in zowel .jpg/png en als .eps-bestand. We bezorgen jou ook een bestandengids, zo weet je perfect welk bestandstype je best wanneer gebruikt. 
  - id-question: tab-question-12
-   question: Hoe verloopt het ontwerpproces voor grafisch ontwerpt van begin tot eind?
+   question: Hoe verloopt het ontwerpproces voor merkbeleving van begin tot eind?
    answer: >
-    <div id="lightgallery">
+    <div id="lightgallery-faq-merkbeleving">
       <a href="/images/samenwerking-branding.jpg">
         <img 
           src="/images/samenwerking-branding.jpg"
-          alt="Grafisch ontwerpproces"
+          alt="Ontwerpproces merkbeleving"
           class="lightgallery-img"
           style="max-height: 60vh; width: auto; max-width: 100%; cursor: zoom-in;">
       </a>
@@ -103,24 +103,32 @@ faq:
 
 
 <!-- Accordion -->
+<!-------------------------- Accordion ------------------------------->
+
 <section id="faq" class="padded-10 padded-t-0 xs-padded-2">
   <div class="padded-md padded-t-0 xs-padded-0">
     <div class="accordion">
-    
+
         {% for item in page.faq %}
 
-        <div class="tab">
-            <input id="{{item.id-question}}" name="tabs" type="checkbox">
-            <label for="{{item.id-question}}">
-                {{item.question}} 
-            </label>
-            <div class="tab-content">
-                <p>{{item.answer}}</p>
-            </div>
-        </div>
+        <details class="tab" name="faq-accordion" id="{{ item.id-question }}">
+            <summary>
+                {{ item.question }}
+            </summary>
 
-        {% endfor %}   
-    
-    </div> 
-  </div>           
+            <div class="tab-content" id="{{ item.id-question }}-answer">
+                {% assign answer_start = item.answer | strip | slice: 0, 1 %}
+
+                {% if answer_start == '<' %}
+                    {{ item.answer }}
+                {% else %}
+                    <p>{{ item.answer }}</p>
+                {% endif %}
+            </div>
+        </details>
+
+        {% endfor %}
+
+    </div>
+  </div>
 </section>

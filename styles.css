@@ -2191,6 +2191,91 @@ label {
 transform: rotate(135deg);
 }
     
+/*-------------------- FAQ Accordion Styles ---------------*/
+
+#faq details.tab {
+    width: 100%;
+    border: 1px solid #c8c8c8;
+    margin: 0 0 -1px;
+}
+
+#faq details.tab summary {
+    position: relative;
+    display: block;
+    padding: .5rem .5rem .5rem 3rem;
+    margin: 0;
+    line-height: 1.8;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 300;
+    list-style: none;
+}
+
+#faq details.tab summary::-webkit-details-marker {
+    display: none;
+}
+
+#faq details.tab summary::marker {
+    content: "";
+}
+
+#faq details.tab summary::after {
+    content: "+";
+    position: absolute;
+    left: .5rem;
+    top: .3rem;
+    display: block;
+    width: 2em;
+    height: 2em;
+    line-height: 2;
+    text-align: center;
+    transition: transform .35s;
+}
+
+#faq details.tab[open] summary {
+    font-weight: 700;
+}
+
+#faq details.tab[open] summary::after {
+    transform: rotate(135deg);
+}
+
+#faq details.tab .tab-content {
+    max-height: none;
+    opacity: 1;
+    padding-left: 3rem;
+    padding-right: 3rem;
+    overflow: visible;
+}
+
+#faq details.tab summary:focus-visible {
+    outline: 2px solid #4A4A4A;
+    outline-offset: -2px;
+    background-color: #fbf8f0;
+    box-shadow: inset 4px 0 0 #4A4A4A;
+}
+
+@media (max-width: 36em) {
+
+    #faq details.tab summary {
+        padding-left: 2.5rem;
+    }
+
+    #faq details.tab .tab-content {
+        padding-left: 2.5rem;
+        padding-right: 1rem;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #faq details.tab summary::after {
+        transition: none;
+    }
+
+}
+
 /* Accordion LIST Styles */
   
 .text-list {
