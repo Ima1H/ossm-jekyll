@@ -1,7 +1,19 @@
-
 <!-------------------------- Structured data ------------------------------->
 
 {% unless page.collection == 'drafts' or page.seo.hide-from-google == true %}
+
+{% assign faq_count = 0 %}
+
+{% if page.url == '/faq.html' %}
+    {% for item in page.faq %}
+        {% assign faq_question = item.question | strip_html | normalize_whitespace | strip %}
+        {% assign faq_answer = item.answer | strip_html | normalize_whitespace | strip %}
+
+        {% if faq_question != empty and faq_answer != empty %}
+            {% assign faq_count = faq_count | plus: 1 %}
+        {% endif %}
+    {% endfor %}
+{% endif %}
 
 <script type="application/ld+json">
 {
@@ -157,7 +169,11 @@
             }
         },
         {
+            {% if faq_count > 0 %}
+            "@type": "FAQPage",
+            {% else %}
             "@type": "WebPage",
+            {% endif %}
             "@id": "{{ canonical_url }}#webpage",
             "url": {{ canonical_url | jsonify }},
             "name": {{ seo_title | jsonify }},
@@ -174,6 +190,34 @@
             "mainEntity": {
                 "@id": "{{ canonical_url }}#project"
             }
+            {% elsif faq_count > 0 %}
+            ,
+            "mainEntity": [
+                {% assign faq_index = 0 %}
+
+                {% for item in page.faq %}
+                    {% assign faq_question = item.question | strip_html | normalize_whitespace | strip %}
+                    {% assign faq_answer = item.answer | strip_html | normalize_whitespace | strip %}
+
+                    {% if faq_question != empty and faq_answer != empty %}
+
+                        {% if faq_index > 0 %},{% endif %}
+
+                        {
+                            "@type": "Question",
+                            "@id": "{{ canonical_url }}#{{ item.id-question }}",
+                            "name": {{ faq_question | jsonify }},
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": {{ faq_answer | jsonify }}
+                            }
+                        }
+
+                        {% assign faq_index = faq_index | plus: 1 %}
+
+                    {% endif %}
+                {% endfor %}
+            ]
             {% endif %}
         }
         {% if page.collection == 'posts' %}
