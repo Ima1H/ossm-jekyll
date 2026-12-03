@@ -8,3 +8,6 @@ title: Ontwerpstudio Soulmade
 description: "Interieurarchitectuur op maat en merkbeleving in het Waasland door Lindsay Nevejans."
 url: "https://www.ossm.be"
 baseurl: ""
+
+include:
+  - _redirects
