@@ -5,7 +5,10 @@ categories:
   - Interieurarchitectuur
 title: Totaalrenovatie CDR - Rupelmonde
 date: 2026-12-19T00:00:00Z
-description: Totaalrenovatie ....
+description: Van een verouderde jaren ’60-villa naar een lichtrijke, open woning
+  waar binnen en buiten naadloos in elkaar overvloeien. Warme materialen,
+  subtiele retro accenten en slim maatwerk brengen het beste van vroeger en
+  vandaag samen.
 client: Charlotte
 testimonial: >-
   Wat ben ik blij dat ik met Lindsay heb samengewerkt!
@@ -65,8 +68,6 @@ seo:
 
 Van een verouderde jaren ’60 vila naar een hedendaagse woning vol licht, ruimte en retro vibes… De woning werd getransformeerd tot een gezellig open interieur waarin de woning en de tuin naadloos in elkaar overvloeien. <br /><br />Dat was namelijk de grootste wens van de eigenares, meer contact met de tuin, vanuit elk plekje in de woning.
 
-Mission completed! We braken hiervoor de muur tussen de keuken en de leefruimte uit. We creëerden zonder een wand te plaatsen, maar dmv maatwerk een aparte keukenberging die afgesloten kan worden met een schuifdeur die verdwijnt tussen keukenwand en de kasten van de keukenberging. <br /><br />Iedereen kreeg zijn eigen vakje voor boekentas/ handtas te leggen bij het binnenkomen. Kwestie van een beetje orde en structuur. Het handvat voor de diepvries werd op een leuke manier deel van de open nissen, zodanig dat je bijna niet ziet dat er een handgreep zit. <br /><br />De bestaande veranda werd afgebroken en vervangen door een uitbouw met dakvenster, zodat de vloer ook volledig kon doorlopen. Schuifdeuren langs 2 kanten zorgen voor een extra buitengevoel.<br /><br />Voor de overige wensen gebruikten we een parket vloer, microtopping op alle kasten afgewisseld met een gerookt eiken fineer. De retro touches werden gestoken in verlichting en meubilair. Het werkblad is uitgevoerd in Dekton en deel van de verlichting komt van Modular. Bij het vervangen van de glazen deur recupereerden we het oorspronkelijke handvat voor een vleugje nostalgie.
-
-&nbsp;
+Mission completed! We braken hiervoor de muur tussen de keuken en de leefruimte uit. We creëerden zonder een wand te plaatsen, maar dmv maatwerk een aparte keukenberging die afgesloten kan worden met een schuifdeur die verdwijnt tussen keukenwand en de kasten van de keukenberging. <br /><br />Iedereen kreeg zijn eigen vakje voor boekentas/ handtas te leggen bij het binnenkomen. Kwestie van een beetje orde en structuur. Het handvat voor de diepvries werd op een leuke manier deel van de open nissen, zodanig dat je bijna niet ziet dat er een handgreep zit. <br /><br />De bestaande veranda werd afgebroken en vervangen door een uitbouw met dakvenster, zodat de vloer ook volledig kon doorlopen. Schuifdeuren langs 2 kanten zorgen voor een extra buitengevoel.<br /><br />Voor de overige wensen gebruikten we een parket vloer, microtopping op alle kasten afgewisseld met een gerookt eiken fineer. De retro touches werden gestoken in verlichting en meubilair. Het werkblad is uitgevoerd in Dekton en deel van de verlichting komt van Modular. Bij het vervangen van de glazen deur recupereerden we het oorspronkelijke handvat voor een vleugje nostalgie.&nbsp;
 
 Afrondingen staken we in elk stuk maatwerk, maar subtiel. Van legplanken, afgeronde kasthoeken tot een volledig gebogen kast. <br />
