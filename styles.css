@@ -85,7 +85,7 @@ html {border: none;} */
 
 .bg-about-us {
     background-image: url('images/imaginate-ossm-34.jpg');
-    background-position: 50% 50%;
+    background-position: 50% 80%;
     background-size: cover;
     border-radius: 20rem 20rem 0rem 0rem;
     /* opacity: 0.8; */
