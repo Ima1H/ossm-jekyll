@@ -2,15 +2,18 @@
 layout: project
 categories:
   - Interieurarchitectuur
-title: VOF - MELSELE
-description: Een kleine rijwoning kreeg een warme, volledig uitgeruste leefruimte dankzij slim maatwerk en een ontwerp dat elke centimeter optimaal benut.
-client: F. 
-testimonial: >-
-  Een kleine rijwoning kreeg een warme, volledig uitgeruste leefruimte dankzij slim maatwerk en een ontwerp dat elke centimeter optimaal benut.
+title: Interieurinrichting VOF - MELSELE
+description: Een kleine rijwoning kreeg een warme, volledig uitgeruste
+  leefruimte dankzij slim maatwerk en een ontwerp dat elke centimeter optimaal
+  benut.
+client: F.
+testimonial: Een kleine rijwoning kreeg een warme, volledig uitgeruste
+  leefruimte dankzij slim maatwerk en een ontwerp dat elke centimeter optimaal
+  benut.
 author: Lindsay Nevejans
 featured: true
 review: true
-featured_image: /uploads/vof-11.jpg
+featured_image: /uploads/vof-14.jpg
 left_image: /uploads/vof-11.jpg
 right_image: /uploads/vof-14.jpg
 project_na:
@@ -66,6 +69,10 @@ project_na:
     image: /uploads/vof-18.jpg
     column_size: col-4_xs-12
     aspect_ratio: portrait
+  - description: ''
+    image: ''
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
 project_voor:
   - description: living
     image: /uploads/vof-1.jpeg
@@ -88,8 +95,9 @@ project_voor:
     column_size: col-6_xs-12
     aspect_ratio: landscape
 seo:
-  title: "Compacte rijwoning met maatwerk in Melsele | OSSM"
-  description: "Slim interieurontwerp voor een kleine rijwoning in Melsele, met notelaar, een keuken met schiereiland en geïntegreerde opbergruimte op maat."
+  title: Compacte rijwoning met maatwerk in Melsele | OSSM
+  description: Slim interieurontwerp voor een kleine rijwoning in Melsele, met
+    notelaar, een keuken met schiereiland en geïntegreerde opbergruimte op maat.
   social_image: /uploads/vof-11.jpg
   keywords:
     - interieurarchitectuur
@@ -98,9 +106,9 @@ seo:
     - nieuwbouw
   hide-from-google: false
 ---
-
 ## Project omschrijving
-F. kwam bij mij terecht met de vraag om een **kleine rijwoning optimaal in te richten**, zodat toekomstige huurders enkel hun tafel, stoelen en zetel hoeven mee te brengen. We kozen voor **maatwerk** dat rust brengt: **notelaar hout** in combinatie met een **keramieken werkblad** voor een warme, kwalitatieve uitstraling, aangevuld met **slimme opbergruimte** die compact wonen comfortabel maakt. Op de vloer komt een lichte maar warme, vierkante tegelvloer van 80cm groot. Tussen de hal en de leefruimte plaatsen we een glazen deur deur waarbij het frame dezelfde kleur van afwerking krijgt als de grepen in de keuken. 
+
+F. kwam bij mij terecht met de vraag om een **kleine rijwoning optimaal in te richten**, zodat toekomstige huurders enkel hun tafel, stoelen en zetel hoeven mee te brengen. We kozen voor **maatwerk** dat rust brengt: **notelaar hout** in combinatie met een **keramieken werkblad** voor een warme, kwalitatieve uitstraling, aangevuld met **slimme opbergruimte** die compact wonen comfortabel maakt. Op de vloer komt een lichte maar warme, vierkante tegelvloer van 80cm groot. Tussen de hal en de leefruimte plaatsen we een glazen deur deur waarbij het frame dezelfde kleur van afwerking krijgt als de grepen in de keuken.
 
 Tijdens het bekijken van het **2D-plan** voerden we kleine maar impactvolle verschuivingen door om de woning logischer en ruimer te laten aanvoelen.
 
