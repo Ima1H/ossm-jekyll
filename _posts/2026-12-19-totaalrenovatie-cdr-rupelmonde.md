@@ -59,7 +59,7 @@ project_na:
     aspect_ratio: portrait
   - description: |
       dressing
-    image: /uploads/soulmade-cdr-kruibeke-lr-050-joachimderous.jpg
+    image: /uploads/soulmade-cdr-kruibeke-lr-048-joachimderous.jpg
     column_size: col-4_xs-12
     aspect_ratio: portrait
   - description: kookeiland
