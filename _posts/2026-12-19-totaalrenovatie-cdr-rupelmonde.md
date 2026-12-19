@@ -56,10 +56,6 @@ project_na:
     image: /uploads/soulmade-cdr-kruibeke-lr-016-joachimderous.jpg
     column_size: col-3_xs-12
     aspect_ratio: landscape
-  - description: uitzicht naar uitbouw
-    image: /uploads/soulmade-cdr-kruibeke-lr-010-joachimderous.jpg
-    column_size: col-3_xs-12
-    aspect_ratio: landscape
   - description: |
       ontbijttafel
     image: /uploads/soulmade-cdr-kruibeke-lr-030-joachimderous.jpg
@@ -71,9 +67,13 @@ project_na:
     column_size: col-4_xs-12
     aspect_ratio: portrait
   - description: kookeiland
-    image: /uploads/soulmade-cdr-kruibeke-lr-033-joachimderous.jpg
+    image: /uploads/soulmade-cdr-kruibeke-lr-033-joachimderous-1.jpg
     column_size: col-4_xs-12
     aspect_ratio: portrait
+  - description: uitzicht naar uitbouw
+    image: /uploads/soulmade-cdr-kruibeke-lr-010-joachimderous.jpg
+    column_size: col-6_xs-12
+    aspect_ratio: landscape
 project_voor:
   - description: ''
     image: /uploads/img-7037.jpeg
