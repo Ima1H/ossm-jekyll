@@ -42,6 +42,10 @@ project_na:
     image: /uploads/soulmade-cdr-kruibeke-lr-018-joachimderous.jpg
     column_size: col-4_xs-12
     aspect_ratio: portrait
+  - description: ''
+    image: ''
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
 project_voor:
   - description: ''
     image: /uploads/img-7037.jpeg
@@ -51,8 +55,16 @@ project_voor:
     image: /uploads/img-7040.jpeg
     column_size: col-4_xs-12
     aspect_ratio: portrait
-  - description: ''
-    image: /uploads/img-7741.jpeg
+  - description: bestaande keuken
+    image: /uploads/img-7742.jpeg
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
+  - description: bestaande dressing
+    image: /uploads/img-7054.jpeg
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
+  - description: bestaande inkomhal
+    image: /uploads/img-7752.jpeg
     column_size: col-4_xs-12
     aspect_ratio: portrait
 seo:
