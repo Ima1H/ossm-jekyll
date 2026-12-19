@@ -69,6 +69,10 @@ project_na:
     image: /uploads/vof-18.jpg
     column_size: col-4_xs-12
     aspect_ratio: portrait
+  - description: ''
+    image: ''
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
 project_voor:
   - description: living
     image: /uploads/vof-1.jpeg
