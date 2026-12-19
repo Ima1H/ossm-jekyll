@@ -74,6 +74,30 @@ project_na:
     image: /uploads/soulmade-cdr-kruibeke-lr-010-joachimderous.jpg
     column_size: col-6_xs-12
     aspect_ratio: landscape
+  - description: haardwand links
+    image: /uploads/soulmade-cdr-kruibeke-lr-045-joachimderous.jpg
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
+  - description: haard center
+    image: /uploads/soulmade-cdr-kruibeke-lr-040-joachimderous.jpg
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
+  - description: haard legplanken
+    image: /uploads/soulmade-cdr-kruibeke-lr-043-joachimderous.jpg
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
+  - description: berging
+    image: /uploads/soulmade-cdr-kruibeke-lr-026-joachimderous.jpg
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
+  - description: keukeneiland kasten stuc
+    image: /uploads/soulmade-cdr-kruibeke-lr-021-joachimderous.jpg
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
+  - description: detail hangkast
+    image: /uploads/soulmade-cdr-kruibeke-lr-032-joachimderous.jpg
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
 project_voor:
   - description: ''
     image: /uploads/img-7037.jpeg
