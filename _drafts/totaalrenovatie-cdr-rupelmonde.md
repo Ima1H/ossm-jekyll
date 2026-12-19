@@ -7,8 +7,8 @@ title: Totaalrenovatie CDR - Rupelmonde
 date: 2026-12-19T00:00:00Z
 description: Van een verouderde jaren ’60-villa naar een lichtrijke, open woning
   waar binnen en buiten naadloos in elkaar overvloeien. Warme materialen,
-  subtiele retro accenten en slim maatwerk brengen het beste van vroeger en
-  vandaag samen.
+  subtiele retro accenten en slim maatwerk brengen het beste van vroeger en nu
+  samen.
 client: Charlotte
 testimonial: >-
   Wat ben ik blij dat ik met Lindsay heb samengewerkt!
