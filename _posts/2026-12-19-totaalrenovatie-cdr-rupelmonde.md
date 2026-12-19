@@ -54,11 +54,11 @@ project_na:
     aspect_ratio: landscape
   - description: leefruimte met open keuken
     image: /uploads/soulmade-cdr-kruibeke-lr-016-joachimderous.jpg
-    column_size: col-3_xs-12
+    column_size: col-6_xs-12
     aspect_ratio: landscape
   - description: |
       ontbijttafel
-    image: /uploads/soulmade-cdr-kruibeke-lr-030-joachimderous.jpg
+    image: /uploads/soulmade-cdr-kruibeke-lr-030-joachimderous-1.jpg
     column_size: col-4_xs-12
     aspect_ratio: portrait
   - description: |
