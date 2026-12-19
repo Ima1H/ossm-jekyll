@@ -46,11 +46,11 @@ project_na:
     aspect_ratio: portrait
   - description: inkomhal
     image: /uploads/soulmade-cdr-kruibeke-lr-001-joachimderous.jpg
-    column_size: col-3_xs-12
+    column_size: col-6_xs-12
     aspect_ratio: landscape
   - description: berging
     image: /uploads/soulmade-cdr-kruibeke-lr-028-joachimderous.jpg
-    column_size: col-3_xs-12
+    column_size: col-6_xs-12
     aspect_ratio: landscape
   - description: leefruimte met open keuken
     image: /uploads/soulmade-cdr-kruibeke-lr-016-joachimderous.jpg
