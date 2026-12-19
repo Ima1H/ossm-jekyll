@@ -56,10 +56,6 @@ project_na:
     image: /uploads/soulmade-cdr-kruibeke-lr-016-joachimderous.jpg
     column_size: col-3_xs-12
     aspect_ratio: landscape
-  - description: ''
-    image: ''
-    column_size: col-4_xs-12
-    aspect_ratio: portrait
   - description: uitzicht naar uitbouw
     image: /uploads/soulmade-cdr-kruibeke-lr-010-joachimderous.jpg
     column_size: col-3_xs-12
