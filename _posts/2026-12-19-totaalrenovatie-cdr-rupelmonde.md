@@ -30,16 +30,72 @@ featured_image: /uploads/soulmade-cdr-kruibeke-lr-022-joachimderous.jpg
 left_image: /uploads/soulmade-cdr-kruibeke-lr-022-joachimderous-1.jpg
 right_image: /uploads/soulmade-cdr-kruibeke-lr-041-joachimderous.jpg
 project_na:
-  - description: doorloop keuken naar berging
-    image: /uploads/soulmade-cdr-kruibeke-lr-025-joachimderous.jpg
+  - description: |
+      doorloop naar berging
+    image: /uploads/soulmade-cdr-kruibeke-lr-025-joachimderous-1.jpg
     column_size: col-4_xs-12
     aspect_ratio: portrait
-  - description: keukeneiland - rondio stopcontacten
-    image: /uploads/soulmade-cdr-kruibeke-lr-020-joachimderous.jpg
+  - description: |
+      eiland stuctechniek + rondio stopcontacten
+    image: /uploads/soulmade-cdr-kruibeke-lr-020-joachimderous-1.jpg
     column_size: col-4_xs-12
     aspect_ratio: portrait
   - description: keuken overzicht
-    image: /uploads/soulmade-cdr-kruibeke-lr-018-joachimderous.jpg
+    image: /uploads/soulmade-cdr-kruibeke-lr-018-joachimderous-1.jpg
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
+  - description: inkomhal
+    image: /uploads/soulmade-cdr-kruibeke-lr-001-joachimderous.jpg
+    column_size: col-6_xs-12
+    aspect_ratio: landscape
+  - description: berging
+    image: /uploads/soulmade-cdr-kruibeke-lr-028-joachimderous.jpg
+    column_size: col-6_xs-12
+    aspect_ratio: landscape
+  - description: |
+      ontbijttafel
+    image: /uploads/soulmade-cdr-kruibeke-lr-030-joachimderous-1.jpg
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
+  - description: |
+      dressing
+    image: /uploads/soulmade-cdr-kruibeke-lr-048-joachimderous.jpg
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
+  - description: kookeiland
+    image: /uploads/soulmade-cdr-kruibeke-lr-033-joachimderous-1.jpg
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
+  - description: leefruimte met open keuken
+    image: /uploads/soulmade-cdr-kruibeke-lr-016-joachimderous.jpg
+    column_size: col-6_xs-12
+    aspect_ratio: landscape
+  - description: uitzicht naar uitbouw
+    image: /uploads/soulmade-cdr-kruibeke-lr-010-joachimderous.jpg
+    column_size: col-6_xs-12
+    aspect_ratio: landscape
+  - description: haardwand links
+    image: /uploads/soulmade-cdr-kruibeke-lr-045-joachimderous.jpg
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
+  - description: haard center
+    image: /uploads/soulmade-cdr-kruibeke-lr-040-joachimderous.jpg
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
+  - description: haard legplanken
+    image: /uploads/soulmade-cdr-kruibeke-lr-043-joachimderous.jpg
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
+  - description: berging
+    image: /uploads/soulmade-cdr-kruibeke-lr-026-joachimderous.jpg
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
+  - description: keukeneiland kasten stuc
+    image: /uploads/soulmade-cdr-kruibeke-lr-021-joachimderous.jpg
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
+  - description: detail hangkast
+    image: /uploads/soulmade-cdr-kruibeke-lr-032-joachimderous.jpg
     column_size: col-4_xs-12
     aspect_ratio: portrait
 project_voor:
@@ -51,8 +107,16 @@ project_voor:
     image: /uploads/img-7040.jpeg
     column_size: col-4_xs-12
     aspect_ratio: portrait
-  - description: ''
-    image: /uploads/img-7741.jpeg
+  - description: bestaande keuken
+    image: /uploads/img-7742.jpeg
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
+  - description: bestaande dressing
+    image: /uploads/img-7054.jpeg
+    column_size: col-4_xs-12
+    aspect_ratio: portrait
+  - description: bestaande inkomhal
+    image: /uploads/img-7752.jpeg
     column_size: col-4_xs-12
     aspect_ratio: portrait
 seo:
