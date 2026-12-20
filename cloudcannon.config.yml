@@ -33,21 +33,38 @@ collections_config:
         type: text
         label: SEO-titel (optioneel)
         comment: Leeg laten voor de automatische projecttitel. Invullen om deze te overschrijven.
+        options:
+          required: false
       seo.description:
         type: textarea
         label: SEO-beschrijving (optioneel)
         comment: Leeg laten om de korte projectomschrijving automatisch te gebruiken.
+        options:
+          required: false
       seo.social_image:
         comment: Leeg laten om de hoofdafbeelding van het project automatisch te gebruiken.
+        options:
+          required: false
+      "project_na[*].description":
+        type: text
+        label: Omschrijving foto 1 (optioneel)
+        options:
+          required: false
+      "project_voor[*].description":
+        type: text
+        label: Omschrijving foto 1 (optioneel)
+        options:
+          required: false
+      "project[*].description":
+        type: text
+        label: Omschrijving foto (optioneel)
+        options:
+          required: false
     schemas:
       interieur:
         name: Interieurarchitectuur
         path: .cloudcannon/schemas/interieur.md
         icon: chair
-      branding:
-        name: Branding
-        path: .cloudcannon/schemas/branding.md
-        icon: palette
     create:
       path: >-
         [relative_base_path]/{date|year}-{date|month}-{date|day}-{title|slugify}.[ext]
@@ -83,21 +100,38 @@ collections_config:
         type: text
         label: SEO-titel (optioneel)
         comment: Leeg laten voor de automatische projecttitel. Invullen om deze te overschrijven.
+        options:
+          required: false
       seo.description:
         type: textarea
         label: SEO-beschrijving (optioneel)
         comment: Leeg laten om de korte projectomschrijving automatisch te gebruiken.
+        options:
+          required: false
       seo.social_image:
         comment: Leeg laten om de hoofdafbeelding van het project automatisch te gebruiken.
+        options:
+          required: false
+      "project_na[*].description":
+        type: text
+        label: Omschrijving foto 1 (optioneel)
+        options:
+          required: false
+      "project_voor[*].description":
+        type: text
+        label: Omschrijving foto 1 (optioneel)
+        options:
+          required: false
+      "project[*].description":
+        type: text
+        label: Omschrijving foto (optioneel)
+        options:
+          required: false
     schemas:
       interieur:
         name: Interieurarchitectuur
         path: .cloudcannon/schemas/interieur.md
         icon: chair
-      branding:
-        name: Branding
-        path: .cloudcannon/schemas/branding.md
-        icon: palette
     create:
       path: >-
         [relative_base_path]/{title|slugify}.[ext]
@@ -172,6 +206,16 @@ _inputs:
       empty_type: array
     cascade: true
   # SEO-instellingen
+  seo.title:
+    type: text
+    label: SEO-titel (optioneel)
+    options:
+      required: false
+  seo.description:
+    type: textarea
+    label: SEO-beschrijving (optioneel)
+    options:
+      required: false
   seo.keywords:
     type: array
     label: Zoekwoorden
@@ -245,6 +289,18 @@ _inputs:
       resize_style: contain
       mime_type: image/webp
       prevent_resize_existing_files: true
+  image_4:
+    type: image
+    label: Foto 4
+    options:
+      width: 2400
+      height: 2400
+      resize_style: contain
+      mime_type: image/webp
+      prevent_resize_existing_files: true
+  description_4:
+    type: text
+    label: Omschrijving foto 4
   description_2:
     type: text
     label: Omschrijving foto 2
@@ -531,6 +587,15 @@ _structures:
           image: ''
           column_size: col-4_xs-12
           aspect_ratio: portrait
+      - label: Twee projectfoto's naast elkaar
+        icon: collections
+        value:
+          description: ''
+          image: ''
+          description_2: ''
+          image_2: ''
+          column_size: col-6_xs-12
+          aspect_ratio: portrait
       - label: Drie projectfoto's naast elkaar
         icon: collections
         value:
@@ -541,4 +606,17 @@ _structures:
           description_3: ''
           image_3: ''
           column_size: col-4_xs-12
+          aspect_ratio: portrait
+      - label: Vier projectfoto's naast elkaar
+        icon: collections
+        value:
+          description: ''
+          image: ''
+          description_2: ''
+          image_2: ''
+          description_3: ''
+          image_3: ''
+          description_4: ''
+          image_4: ''
+          column_size: col-3_xs-12
           aspect_ratio: portrait

@@ -36,6 +36,12 @@ layout: default
   .ossm-project-hero__intro {
     min-width: 0;
   }
+  /* Desktop: de onderkant van de knop staat gelijk met beide hero-foto's. */
+  @media (min-width: 1025px) {
+    .ossm-project-hero__intro {
+      align-self: end;
+    }
+  }
   .ossm-project-hero__intro .title-testimonial {
     margin: 0 0 1.5rem;
     padding: 0;
@@ -148,13 +154,14 @@ layout: default
          id="lightgallery">
 
   {% for item in page.project_na %}
-    {% assign photo_keys = 'image,image_2,image_3' | split: ',' %}
+    {% assign photo_keys = 'image,image_2,image_3,image_4' | split: ',' %}
     {% for photo_key in photo_keys %}
       {% assign photo = item[photo_key] %}
       {% if photo and photo != empty %}
         {% assign photo_description = item.description %}
         {% if photo_key == 'image_2' %}{% assign photo_description = item.description_2 %}{% endif %}
         {% if photo_key == 'image_3' %}{% assign photo_description = item.description_3 %}{% endif %}
+        {% if photo_key == 'image_4' %}{% assign photo_description = item.description_4 %}{% endif %}
         <a aria-label="{{ photo_description | default: page.title | escape }}"
            class="{{ item.column_size | default: 'col-4_xs-12' }}"
            href="{{ photo | relative_url | escape }}"
@@ -180,13 +187,14 @@ layout: default
   <h2 class="col-12 padded-l-05">Foto's vooraf</h2>
 
   {% for item in page.project_voor %}
-    {% assign photo_keys = 'image,image_2,image_3' | split: ',' %}
+    {% assign photo_keys = 'image,image_2,image_3,image_4' | split: ',' %}
     {% for photo_key in photo_keys %}
       {% assign photo = item[photo_key] %}
       {% if photo and photo != empty %}
         {% assign photo_description = item.description %}
         {% if photo_key == 'image_2' %}{% assign photo_description = item.description_2 %}{% endif %}
         {% if photo_key == 'image_3' %}{% assign photo_description = item.description_3 %}{% endif %}
+        {% if photo_key == 'image_4' %}{% assign photo_description = item.description_4 %}{% endif %}
         <a aria-label="{{ photo_description | default: page.title | escape }}"
            class="{{ item.column_size | default: 'col-4_xs-12' }}"
            href="{{ photo | relative_url | escape }}"
