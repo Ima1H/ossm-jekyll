@@ -4,7 +4,7 @@
 
 {% assign faq_count = 0 %}
 
-{% if page.url == '/faq.html' %}
+{% if page.url == '/faq.html' or page.url == '/faq' %}
     {% for item in page.faq %}
         {% assign faq_question = item.question | strip_html | normalize_whitespace | strip %}
         {% assign faq_answer = item.answer | strip_html | normalize_whitespace | strip %}
@@ -64,11 +64,7 @@
                 "Interieuradvies",
                 "Interieurontwerp",
                 "Totaalontwerp",
-                "Maatwerk",
-                "Merkbeleving",
-                "Branding",
-                "Grafisch ontwerp",
-                "Visuele identiteit"
+                "Maatwerk"
             ],
             "hasOfferCatalog": {
                 "@type": "OfferCatalog",
@@ -84,12 +80,6 @@
                         "@type": "Offer",
                         "itemOffered": {
                             "@id": "{{ site.url }}/#interieuradvies"
-                        }
-                    },
-                    {
-                        "@type": "Offer",
-                        "itemOffered": {
-                            "@id": "{{ site.url }}/#merkbeleving"
                         }
                     }
                 ]
@@ -111,9 +101,7 @@
             "knowsAbout": [
                 "Interieurarchitectuur",
                 "Interieuradvies",
-                "Interieurontwerp",
-                "Branding",
-                "Merkbeleving"
+                "Interieurontwerp"
             ]
         },
         {
@@ -133,7 +121,7 @@
             "name": "Interieurarchitectuur op maat",
             "serviceType": "Interieurarchitectuur",
             "description": "Persoonlijke interieurontwerpen en totaalconcepten voor particulieren en ondernemers, afgestemd op hun levensstijl, wensen en noden.",
-            "url": "{{ site.url }}/aanbod.html#interieur",
+            "url": "{{ site.url }}/aanbod#interieurproject",
             "provider": {
                 "@id": "{{ site.url }}/#organization"
             },
@@ -148,24 +136,13 @@
             "name": "Interieuradvies",
             "serviceType": "Interieuradvies",
             "description": "Persoonlijk interieuradvies aan huis, afgestemd op jouw ruimte, stijl, wensen en budget.",
-            "url": "{{ site.url }}/interieur-aanbod.html",
+            "url": "{{ site.url }}/aanbod#adviessessie",
             "provider": {
                 "@id": "{{ site.url }}/#organization"
             },
             "areaServed": {
                 "@type": "Place",
                 "name": "Waasland"
-            }
-        },
-        {
-            "@type": "Service",
-            "@id": "{{ site.url }}/#merkbeleving",
-            "name": "Branding en merkbeleving",
-            "serviceType": "Branding en grafisch ontwerp",
-            "description": "Ontwikkeling van een herkenbare visuele identiteit voor ondernemers, waarbij branding en interieur op elkaar worden afgestemd.",
-            "url": "{{ site.url }}/merkbeleving-aanbod.html",
-            "provider": {
-                "@id": "{{ site.url }}/#organization"
             }
         },
         {
@@ -237,12 +214,13 @@
             },
             "datePublished": "{{ page.date | date_to_xmlschema }}",
             "genre": {{ page.categories | jsonify }},
+            "keywords": {{ page.seo.keywords | default: page.tags | default: page.categories | jsonify }},
             "mainEntityOfPage": {
                 "@id": "{{ canonical_url }}#webpage"
             }
-            {% if page.featured_image and page.featured_image != '' %}
+            {% if seo_image and seo_image != '' %}
             ,
-            "image": {{ page.featured_image | absolute_url | jsonify }}
+            "image": {{ seo_image | absolute_url | jsonify }}
             {% endif %}
         }
         {% endif %}

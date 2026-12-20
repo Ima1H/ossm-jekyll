@@ -2,32 +2,107 @@
 layout: default
 ---
 
+<!-- ==================== PROJECT STYLES ==================== -->
+<style>
+  .ossm-project-hero {
+    display: block;
+    padding-bottom: clamp(2rem, 4vw, 5rem);
+  }
+  .ossm-project-hero__heading {
+    width: 100%;
+    margin-bottom: clamp(1.25rem, 3vw, 3rem);
+  }
+  .ossm-project-hero__heading h1 {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    font-size: clamp(1.7rem, 3.1vw, 3.5rem);
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+  }
+  .ossm-project-hero__heading .title-categories {
+    margin-top: .75rem;
+  }
+  .ossm-project-hero__body {
+    display: grid;
+    grid-template-columns: minmax(0, .8fr) repeat(2, minmax(0, 1fr));
+    gap: clamp(1rem, 3vw, 3rem);
+    align-items: start;
+  }
+  .ossm-project-hero__body--single {
+    grid-template-columns: minmax(0, .8fr) minmax(0, 1fr);
+  }
+  .ossm-project-hero__intro {
+    min-width: 0;
+  }
+  .ossm-project-hero__intro .title-testimonial {
+    margin: 0 0 1.5rem;
+    padding: 0;
+  }
+  .ossm-project-hero__intro .button-header {
+    display: inline-flex;
+    align-items: center;
+    gap: .4em;
+    max-width: 100%;
+  }
+  .ossm-project-hero__photo {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    min-width: 0;
+    margin: 0;
+  }
+  .ossm-project-hero__photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .ossm-project-content-section {
+    padding-bottom: clamp(1rem, 3vw, 3rem);
+  }
+  .ossm-project-content {
+    width: 100%;
+    max-width: 66.6667%;
+    box-sizing: border-box;
+    margin: 0;
+    overflow-wrap: break-word;
+  }
+  @media (max-width: 1024px) {
+    .ossm-project-hero__body {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+    .ossm-project-hero__intro {
+      grid-column: 1 / -1;
+    }
+  }
+  @media (max-width: 767px) {
+    .ossm-project-hero__body,
+    .ossm-project-hero__body--single {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .ossm-project-hero__photo--right {
+      display: none;
+    }
+    .ossm-project-hero__photo--only {
+      display: block;
+    }
+    .ossm-project-content {
+      max-width: 100%;
+    }
+  }
+</style>
+
 <!-- ==================== BANNER ==================== -->
+<section class="ossm-project-hero padded-16 padded-t-12 mdl-padded-7 mdl-padded-l-10 mdl-padded-t-13 sm-padded-4 xs-padded-2 sm-padded-t-8 xs-padded-t-10">
+  <div class="ossm-project-hero__heading">
+    <h1 class="title-medium-oversized" data-editable="text" data-prop="title">{{ page.title }}</h1>
+    <p class="title-categories">{{ page.categories | join: ', ' }}</p>
+  </div>
 
-<section class="grid padded-16 padded-t-12 mdl-padded-7 mdl-padded-l-10 mdl-padded-t-13 sm-padded-4 xs-padded-2 sm-padded-t-8 xs-padded-t-10 tall-80 md-tall-50 xs-tall-30">
-
-  <div class="grid col-3_lg-4_md-7_sm-10">
-
-    <div class="col-12-top">
-
-      <h1 class="col-4-left padded-0 title-medium-oversized"
-          data-editable="text"
-          data-prop="title">{{ page.title }}</h1>
-
-      <p class="title-categories">{{ page.categories }}</p>
-
-    </div>
-
-    <div class="col-12-middle">
-
-      <h3 class="title-testimonial padded-r-3"
-          data-editable="text"
-          data-prop="description">{{ page.description }}</h3>
-
-    </div>
-
-    <div class="col-12-bottom padded-b-0 md-padded-b-5">
-
+  <div class="ossm-project-hero__body{% unless page.left_image and page.left_image != empty and page.right_image and page.right_image != empty %} ossm-project-hero__body--single{% endunless %}">
+    <div class="ossm-project-hero__intro">
+      <h3 class="title-testimonial" data-editable="text" data-prop="description">{{ page.description }}</h3>
       <a class="padded-05 bg-border-yellow button-header" href="/contact.html#contact">
 
         <span>Plan een gesprek in</span>
@@ -37,53 +112,27 @@ layout: default
         </svg>
 
       </a>
-
     </div>
 
+    {% if page.left_image and page.left_image != empty %}
+      <figure class="ossm-project-hero__photo">
+        <img src="{{ page.left_image | relative_url | escape }}" alt="{{ page.title | escape }} – interieur" decoding="async">
+      </figure>
+    {% endif %}
+    {% if page.right_image and page.right_image != empty %}
+      <figure class="ossm-project-hero__photo ossm-project-hero__photo--right{% unless page.left_image and page.left_image != empty %} ossm-project-hero__photo--only{% endunless %}">
+        <img src="{{ page.right_image | relative_url | escape }}" alt="{{ page.title | escape }} – interieurdetail" decoding="async">
+      </figure>
+    {% endif %}
   </div>
-
-  <!-- Desktop banner -->
-
-  <div class="grid-spaceBetween col-8 hide-md">
-
-    <div class="col-5-bottom bg-image position-img-1 tall-50"
-         style="background-image: url('{{ page.left_image }}');">
-    </div>
-
-    <div class="col-5 bg-image position-img-2 height-50"
-         style="background-image: url('{{ page.right_image }}');">
-    </div>
-
-  </div>
-
-  <!-- Tablet banner -->
-
-  <div class="grid col-12 show-md hide-sm">
-
-    <div class="col-bottom bg-image tall-50"
-         style="background-image: url('{{ page.left_image }}');">
-    </div>
-
-  </div>
-
-  <!-- Mobile banner -->
-
-  <div class="grid col-12 hide-md show-sm">
-
-    <div class="col-bottom bg-image tall-50"
-         style="background-image: url('{{ page.left_image }}');">
-    </div>
-
-  </div>
-
 </section>
 
 
 <!-- ==================== CONTENT ==================== -->
 
-<section class="grid padded-16 padded-b-10 mdl-padded-7 mdl-padded-l-10 sm-padded-4 xs-padded-2 padded-t-0 md-padded-t-0 md-padded-b-1">
+<section class="ossm-project-content-section grid padded-16 padded-b-3 mdl-padded-7 mdl-padded-l-10 sm-padded-4 xs-padded-2 padded-t-0 md-padded-t-0 md-padded-b-1">
 
-  <div class="col-12-center padded-1 padded-t-2"
+  <div class="ossm-project-content padded-1 padded-t-2"
        data-cms-edit="content">
 
     {{ content }}
@@ -99,17 +148,23 @@ layout: default
          id="lightgallery">
 
   {% for item in page.project_na %}
-
-    <a class="{{ item.column_size }}"
-       href="{{ item.image | relative_url }}"
-       data-sub-html="">
-
-      <div class="lightgallery-img bg-image {{ item.aspect_ratio }}"
-           style="background-image: url('{{ item.image | relative_url }}');">
-      </div>
-
-    </a>
-
+    {% assign photo_keys = 'image,image_2,image_3' | split: ',' %}
+    {% for photo_key in photo_keys %}
+      {% assign photo = item[photo_key] %}
+      {% if photo and photo != empty %}
+        {% assign photo_description = item.description %}
+        {% if photo_key == 'image_2' %}{% assign photo_description = item.description_2 %}{% endif %}
+        {% if photo_key == 'image_3' %}{% assign photo_description = item.description_3 %}{% endif %}
+        <a aria-label="{{ photo_description | default: page.title | escape }}"
+           class="{{ item.column_size | default: 'col-4_xs-12' }}"
+           href="{{ photo | relative_url | escape }}"
+           data-sub-html="">
+          <div class="lightgallery-img bg-image {{ item.aspect_ratio | default: 'portrait' }}"
+               style="background-image: url('{{ photo | relative_url | escape }}');">
+          </div>
+        </a>
+      {% endif %}
+    {% endfor %}
   {% endfor %}
 
 </section>
@@ -125,17 +180,23 @@ layout: default
   <h2 class="col-12 padded-l-05">Foto's vooraf</h2>
 
   {% for item in page.project_voor %}
-
-    <a class="{{ item.column_size }}"
-       href="{{ item.image | relative_url }}"
-       data-sub-html="">
-
-      <div class="lightgallery-img bg-image {{ item.aspect_ratio }}"
-           style="background-image: url('{{ item.image | relative_url }}');">
-      </div>
-
-    </a>
-
+    {% assign photo_keys = 'image,image_2,image_3' | split: ',' %}
+    {% for photo_key in photo_keys %}
+      {% assign photo = item[photo_key] %}
+      {% if photo and photo != empty %}
+        {% assign photo_description = item.description %}
+        {% if photo_key == 'image_2' %}{% assign photo_description = item.description_2 %}{% endif %}
+        {% if photo_key == 'image_3' %}{% assign photo_description = item.description_3 %}{% endif %}
+        <a aria-label="{{ photo_description | default: page.title | escape }}"
+           class="{{ item.column_size | default: 'col-4_xs-12' }}"
+           href="{{ photo | relative_url | escape }}"
+           data-sub-html="">
+          <div class="lightgallery-img bg-image {{ item.aspect_ratio | default: 'portrait' }}"
+               style="background-image: url('{{ photo | relative_url | escape }}');">
+          </div>
+        </a>
+      {% endif %}
+    {% endfor %}
   {% endfor %}
 
 </section>

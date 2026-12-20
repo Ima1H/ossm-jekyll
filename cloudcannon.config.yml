@@ -7,6 +7,38 @@ collections_config:
     name: Projecten
     output: true
     icon: work
+    _inputs:
+      title:
+        type: text
+        label: Projecttitel
+        options:
+          required: true
+          required_message: Vul de titel van het project in.
+      date:
+        type: date
+        label: Publicatiedatum
+        instance_value: NOW
+        comment: Bij een nieuw project staat de datum automatisch op vandaag; je kunt die aanpassen.
+        options:
+          required: true
+          required_message: Kies een projectdatum voordat je opslaat.
+      description:
+        type: textarea
+        label: Omschrijving
+        comment: Korte projectintroductie en automatische SEO-beschrijving.
+        options:
+          required: true
+          required_message: Vul een korte omschrijving van het project in.
+      seo.title:
+        type: text
+        label: SEO-titel (optioneel)
+        comment: Leeg laten voor de automatische projecttitel. Invullen om deze te overschrijven.
+      seo.description:
+        type: textarea
+        label: SEO-beschrijving (optioneel)
+        comment: Leeg laten om de korte projectomschrijving automatisch te gebruiken.
+      seo.social_image:
+        comment: Leeg laten om de hoofdafbeelding van het project automatisch te gebruiken.
     schemas:
       interieur:
         name: Interieurarchitectuur
@@ -25,6 +57,38 @@ collections_config:
     output: true
     url: /drafts/[slug].html
     icon: stylus_pencil
+    _inputs:
+      title:
+        type: text
+        label: Projecttitel
+        options:
+          required: true
+          required_message: Vul de titel van het project in.
+      date:
+        type: date
+        label: Publicatiedatum
+        instance_value: NOW
+        comment: Bij een nieuw project staat de datum automatisch op vandaag; je kunt die aanpassen.
+        options:
+          required: true
+          required_message: Kies een projectdatum voordat je opslaat.
+      description:
+        type: textarea
+        label: Omschrijving
+        comment: Korte projectintroductie en automatische SEO-beschrijving.
+        options:
+          required: true
+          required_message: Vul een korte omschrijving van het project in.
+      seo.title:
+        type: text
+        label: SEO-titel (optioneel)
+        comment: Leeg laten voor de automatische projecttitel. Invullen om deze te overschrijven.
+      seo.description:
+        type: textarea
+        label: SEO-beschrijving (optioneel)
+        comment: Leeg laten om de korte projectomschrijving automatisch te gebruiken.
+      seo.social_image:
+        comment: Leeg laten om de hoofdafbeelding van het project automatisch te gebruiken.
     schemas:
       interieur:
         name: Interieurarchitectuur
@@ -116,6 +180,12 @@ _inputs:
   seo.social_image:
     type: image
     label: Social media afbeelding
+    options:
+      width: 2400
+      height: 2400
+      resize_style: contain
+      mime_type: image/jpeg
+      prevent_resize_existing_files: true
   seo.hide-from-google:
     type: checkbox
     label: Verbergen voor Google
@@ -124,15 +194,63 @@ _inputs:
   featured_image:
     type: image
     label: Hoofdafbeelding
+    options:
+      width: 2400
+      height: 2400
+      resize_style: contain
+      mime_type: image/webp
+      prevent_resize_existing_files: true
   left_image:
     type: image
     label: Linker bannerfoto
+    options:
+      width: 2400
+      height: 2400
+      resize_style: contain
+      mime_type: image/webp
+      prevent_resize_existing_files: true
   right_image:
     type: image
     label: Rechter bannerfoto
+    options:
+      width: 2400
+      height: 2400
+      resize_style: contain
+      mime_type: image/webp
+      prevent_resize_existing_files: true
   image:
     type: image
     label: Afbeelding
+    options:
+      width: 2400
+      height: 2400
+      resize_style: contain
+      mime_type: image/webp
+      prevent_resize_existing_files: true
+  image_2:
+    type: image
+    label: Foto 2
+    options:
+      width: 2400
+      height: 2400
+      resize_style: contain
+      mime_type: image/webp
+      prevent_resize_existing_files: true
+  image_3:
+    type: image
+    label: Foto 3
+    options:
+      width: 2400
+      height: 2400
+      resize_style: contain
+      mime_type: image/webp
+      prevent_resize_existing_files: true
+  description_2:
+    type: text
+    label: Omschrijving foto 2
+  description_3:
+    type: text
+    label: Omschrijving foto 3
   images:
     type: array
     options:
@@ -142,12 +260,12 @@ _inputs:
     type: array
     label: Foto's na
     options:
-      structures: _structures.project_gallery
+      structures: _structures.project_gallery_rows
   project_voor:
     type: array
     label: Foto's vooraf
     options:
-      structures: _structures.project_gallery
+      structures: _structures.project_gallery_rows
   project:
     type: array
     label: Projectgalerij
@@ -181,18 +299,36 @@ _inputs:
   first_image:
     type: image
     label: Eerste afbeelding
+    options:
+      width: 2400
+      height: 2400
+      resize_style: contain
+      mime_type: image/webp
+      prevent_resize_existing_files: true
   first_alt:
     type: text
     label: Eerste afbeeldingsomschrijving
   second_image:
     type: image
     label: Tweede afbeelding
+    options:
+      width: 2400
+      height: 2400
+      resize_style: contain
+      mime_type: image/webp
+      prevent_resize_existing_files: true
   second_alt:
     type: text
     label: Tweede afbeeldingsomschrijving
   third_image:
     type: image
     label: Derde afbeelding
+    options:
+      width: 2400
+      height: 2400
+      resize_style: contain
+      mime_type: image/webp
+      prevent_resize_existing_files: true
   third_alt:
     type: text
     label: Derde afbeeldingsomschrijving
@@ -255,6 +391,11 @@ _editables:
     table: true
     link: true
     image: true
+    width: 2400
+    height: 2400
+    resize_style: contain
+    mime_type: image/webp
+    prevent_resize_existing_files: true
     embed: true
 # Code
     code: true
@@ -378,5 +519,26 @@ _structures:
         value:
           description: ''
           image: ''
+          column_size: col-4_xs-12
+          aspect_ratio: portrait
+  project_gallery_rows:
+    style: modal
+    values:
+      - label: Eén projectfoto
+        icon: image
+        value:
+          description: ''
+          image: ''
+          column_size: col-4_xs-12
+          aspect_ratio: portrait
+      - label: Drie projectfoto's naast elkaar
+        icon: collections
+        value:
+          description: ''
+          image: ''
+          description_2: ''
+          image_2: ''
+          description_3: ''
+          image_3: ''
           column_size: col-4_xs-12
           aspect_ratio: portrait

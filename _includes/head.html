@@ -1,5 +1,5 @@
 
-<head>
+
 
     <meta charset="utf-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
@@ -11,7 +11,14 @@
     {% assign seo_defaults = site.data.site-settings.seo %}
     {% assign seo_title = page.seo.title | default: page.title | default: seo_defaults.title | default: site.title %}
     {% assign seo_description = page.seo.description | default: page.description | default: seo_defaults.description | default: site.description %}
-    {% assign seo_image = page.seo.social_image | default: page.featured_image | default: seo_defaults.social_image %}
+    {% assign seo_image = page.seo.social_image | default: page.featured_image | default: page.left_image | default: page.right_image | default: seo_defaults.social_image %}
+
+    {% if page.layout == 'project' %}
+        {% assign project_title = page.title | append: ' | OSSM' %}
+        {% assign project_description = page.description | default: page.content | markdownify | strip_html | normalize_whitespace | truncate: 160 %}
+        {% assign seo_title = page.seo.title | default: project_title %}
+        {% assign seo_description = page.seo.description | default: project_description | default: seo_defaults.description | default: site.description %}
+    {% endif %}
     {% assign seo_author = page.author | default: seo_defaults.author | default: "Lindsay Nevejans" %}
     {% assign seo_site_name = seo_defaults.site_name | default: "Ontwerpstudio Soulmade" %}
     {% assign canonical_url = page.url | replace: 'index.html', '' | absolute_url %}
@@ -119,4 +126,4 @@
 
     <link rel="stylesheet" href="/styles.css">
 
-</head>
+
