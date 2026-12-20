@@ -6,11 +6,11 @@ layout: default
 <style>
   .ossm-project-hero {
     display: block;
-    padding-bottom: clamp(2rem, 4vw, 5rem);
+    padding-bottom: clamp(3rem, 6vw, 7rem);
   }
   .ossm-project-hero__heading {
     width: 100%;
-    margin-bottom: clamp(1.25rem, 3vw, 3rem);
+    margin-bottom: clamp(1.5rem, 3.5vw, 3.5rem);
   }
   .ossm-project-hero__heading h1 {
     width: 100%;
@@ -36,12 +36,6 @@ layout: default
   .ossm-project-hero__intro {
     min-width: 0;
   }
-  /* Desktop: de onderkant van de knop staat gelijk met beide hero-foto's. */
-  @media (min-width: 1025px) {
-    .ossm-project-hero__intro {
-      align-self: end;
-    }
-  }
   .ossm-project-hero__intro .title-testimonial {
     margin: 0 0 1.5rem;
     padding: 0;
@@ -65,7 +59,7 @@ layout: default
     object-fit: cover;
   }
   .ossm-project-content-section {
-    padding-bottom: clamp(1rem, 3vw, 3rem);
+    padding-bottom: clamp(2rem, 4vw, 5rem);
   }
   .ossm-project-content {
     width: 100%;
@@ -74,18 +68,48 @@ layout: default
     margin: 0;
     overflow-wrap: break-word;
   }
+  /* Desktop: dezelfde driedeling als de galerij, met extra witruimte.
+     De foto's blijven iets smaller dan een col-4 galerijfoto, ook op brede schermen. */
+  @media (min-width: 1025px) {
+    .ossm-project-hero__body {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0;
+      align-items: end;
+    }
+    .ossm-project-hero__intro {
+      align-self: end;
+      padding-right: clamp(1.5rem, 3vw, 3.5rem);
+    }
+    .ossm-project-hero__photo {
+      width: calc(90% - 1rem);
+      margin-inline: auto;
+    }
+    .ossm-project-hero__body--single .ossm-project-hero__photo {
+      grid-column: 2 / 4;
+      width: calc(45% - 1rem);
+      justify-self: center;
+    }
+  }
   @media (max-width: 1024px) {
     .ossm-project-hero__body {
       grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     }
     .ossm-project-hero__intro {
       grid-column: 1 / -1;
+      margin-bottom: 1rem;
+    }
+    .ossm-project-hero__photo {
+      width: 92%;
+      margin-inline: auto;
     }
   }
   @media (max-width: 767px) {
     .ossm-project-hero__body,
     .ossm-project-hero__body--single {
       grid-template-columns: minmax(0, 1fr);
+    }
+    .ossm-project-hero__photo {
+      width: 100%;
     }
     .ossm-project-hero__photo--right {
       display: none;
