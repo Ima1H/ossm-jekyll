@@ -78,16 +78,28 @@ layout: default
     }
     .ossm-project-hero__intro {
       align-self: end;
-      padding-right: clamp(1.5rem, 3vw, 3.5rem);
+      padding-right: clamp(7.5rem, 3vw, 3.5rem);
     }
     .ossm-project-hero__photo {
       width: calc(90% - 1rem);
       margin-inline: auto;
     }
+    /* Alleen de linkerfoto schuift op: 1rem tussen beide foto's,
+       gelijk aan de twee galerij-kolompaddings van 0.5rem. */
+    .ossm-project-hero__body:not(.ossm-project-hero__body--single) .ossm-project-hero__photo:not(.ossm-project-hero__photo--right) {
+      position: relative;
+      left: 10%;
+    }
     .ossm-project-hero__body--single .ossm-project-hero__photo {
       grid-column: 2 / 4;
       width: calc(45% - 1rem);
       justify-self: center;
+    }
+  }
+  /* Op smallere desktops blijft de introductietekst voldoende breed. */
+  @media (min-width: 1025px) and (max-width: 1279px) {
+    .ossm-project-hero__intro {
+      padding-right: clamp(2rem, 4vw, 4rem);
     }
   }
   @media (max-width: 1024px) {
@@ -101,6 +113,18 @@ layout: default
     .ossm-project-hero__photo {
       width: 92%;
       margin-inline: auto;
+    }
+  }
+  @media (min-width: 768px) and (max-width: 1024px) {
+    .ossm-project-hero__body:not(.ossm-project-hero__body--single) {
+      column-gap: 1rem;
+    }
+    .ossm-project-hero__body:not(.ossm-project-hero__body--single) .ossm-project-hero__photo {
+      margin-inline: 0;
+      justify-self: end;
+    }
+    .ossm-project-hero__body:not(.ossm-project-hero__body--single) .ossm-project-hero__photo--right {
+      justify-self: start;
     }
   }
   @media (max-width: 767px) {
